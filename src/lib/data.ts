@@ -9,6 +9,7 @@ import { mockMonitors as monitorProducts } from './mockMonitors';
 import { mockConsoles as consoleProducts } from './mockConsoles';
 import type { Product, Smartphone, TVProduct, LaptopProduct, ApplianceProduct, FilterOptions } from './types';
 import { getStoredProducts } from './adminData';
+import yearEvidence from './verifiedPhoneYears.json';
 import { indexProduct, rankProducts, type SearchEntry } from './catalogSearch';
 import { compareListingProducts, getCatalogDisplayPrices } from './catalogListing';
 import { projectPhoneSpecs } from './smartphoneSpecFields';
@@ -117,6 +118,24 @@ const EXACT_PRODUCT_ALIASES: Record<string, string> = {
   'msi-claw-a1m-089tr': 'msi-msi-claw-a1m-intel-core-ultra-7-155h-1-tb-a1m-089tr-918423'
 };
 
+// Keep the original historical snapshots intact. The public catalog applies
+// source-backed year corrections only to the reviewed ID and exact variant.
+const phoneYears: Record<string, { name: string; year: number; specialEdition?: boolean }> = yearEvidence.records;
+
+function withVerifiedYear(product: Product): Product {
+  const entry = phoneYears[product.id];
+  if (!entry || product.brand !== 'Apple' || product.category !== 'smartphones' ||
+      product.name !== entry.name || product.releaseYear === entry.year) return product;
+  const sourceUrl = entry.specialEdition ? yearEvidence.specialEditionUrl : yearEvidence.sourceUrl;
+  return {
+    ...product, releaseYear: entry.year,
+    fieldSources: [...(product.fieldSources ?? []), {
+      fields: ['releaseYear'], sourceUrl, checkedAt: yearEvidence.checkedAt,
+      scopeNote: 'Apple tarafından belirtilen model tanıtım yılı.',
+    }],
+  };
+}
+
 // The store replaces its array on save, delete and reset. Cache against that
 // reference, not a fresh filter result. Never resolve an excluded slug as an alias.
 let snapshot: Product[] | undefined;
@@ -130,7 +149,7 @@ function publicProducts(): Product[] {
     exactIds.clear();
     exactSlugs.clear();
     excludedKeys.clear();
-    visible = raw.filter(product => {
+    visible = raw.map(withVerifiedYear).filter(product => {
       const blocked = isCanonicalExcluded(product.id) || isCanonicalExcluded(product.slug);
       const id = product.id.toLowerCase();
       const slug = (product.slug || product.id).toLowerCase();

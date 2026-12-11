@@ -1,0 +1,145 @@
+{
+  "checkedAt": "2026-12-11T23:39:10.261Z",
+  "sourceUrl": "https://support.apple.com/en-us/108044",
+  "specialEditionUrl": "https://www.apple.com/newsroom/2017/03/apple-introduces-iphone-7-and-iphone-7-plus-productred-special-edition/",
+  "records": {
+    "apple-apple-iphone-air-1-tb-1027085": {
+      "name": "Apple iPhone Air (1 TB)",
+      "year": 2025
+    },
+    "apple-apple-iphone-air-512-gb-1027084": {
+      "name": "Apple iPhone Air (512 GB)",
+      "year": 2025
+    },
+    "apple-apple-iphone-air-256-gb-1027083": {
+      "name": "Apple iPhone Air (256 GB)",
+      "year": 2025
+    },
+    "apple-apple-iphone-17-512-gb-1027085": {
+      "name": "Apple iPhone 17 (512 GB)",
+      "year": 2025
+    },
+    "apple-apple-iphone-17-256-gb-1027084": {
+      "name": "Apple iPhone 17 (256 GB)",
+      "year": 2025
+    },
+    "apple-apple-iphone-17-pro-1-tb-1027083": {
+      "name": "Apple iPhone 17 Pro (1 TB)",
+      "year": 2025
+    },
+    "apple-apple-iphone-17-pro-512-gb-1027082": {
+      "name": "Apple iPhone 17 Pro (512 GB)",
+      "year": 2025
+    },
+    "apple-apple-iphone-17-pro-256-gb-1023349": {
+      "name": "Apple iPhone 17 Pro (256 GB)",
+      "year": 2025
+    },
+    "apple-apple-iphone-16-pro-256-gb-960858": {
+      "name": "Apple iPhone 16 Pro (256 GB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-16-pro-128-gb-952452": {
+      "name": "Apple iPhone 16 Pro (128 GB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-16-plus-128-gb-959953": {
+      "name": "Apple iPhone 16 Plus (128 GB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-16-128-gb-959779": {
+      "name": "Apple iPhone 16 (128 GB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-11-128-gb-335107": {
+      "name": "Apple iPhone 11 (128 GB)",
+      "year": 2019
+    },
+    "apple-apple-iphone-16-pro-1-tb-960860": {
+      "name": "Apple iPhone 16 Pro (1 TB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-16-pro-512-gb-960859": {
+      "name": "Apple iPhone 16 Pro (512 GB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-16-256-gb-960853": {
+      "name": "Apple iPhone 16 (256 GB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-xs-max-512-gb-131639": {
+      "name": "Apple iPhone XS Max (512 GB)",
+      "year": 2018
+    },
+    "apple-apple-iphone-xs-512-gb-131614": {
+      "name": "Apple iPhone XS (512 GB)",
+      "year": 2018
+    },
+    "apple-apple-iphone-se-3-2022-128-gb-758817": {
+      "name": "Apple iPhone SE 3 (2022) (128 GB)",
+      "year": 2022
+    },
+    "apple-apple-iphone-7-product-red-special-edition-256-gb-76236": {
+      "name": "Apple iPhone 7 (PRODUCT)RED Special Edition (256 GB)",
+      "year": 2017,
+      "specialEdition": true
+    },
+    "apple-apple-iphone-7-product-red-special-edition-128-gb-75834": {
+      "name": "Apple iPhone 7 (PRODUCT)RED Special Edition (128 GB)",
+      "year": 2017,
+      "specialEdition": true
+    },
+    "apple-apple-iphone-7-128-gb-61487": {
+      "name": "Apple iPhone 7 (128 GB)",
+      "year": 2016
+    },
+    "apple-apple-iphone-6s-plus-128-gb-31582": {
+      "name": "Apple iPhone 6s Plus (128 GB)",
+      "year": 2015
+    },
+    "apple-apple-iphone-6-plus-128-gb-1099": {
+      "name": "Apple iPhone 6 Plus (128 GB)",
+      "year": 2014
+    },
+    "apple-apple-iphone-6s-128-gb-31580": {
+      "name": "Apple iPhone 6s (128 GB)",
+      "year": 2015
+    },
+    "apple-apple-iphone-se-128-gb-76038": {
+      "name": "Apple iPhone SE (128 GB)",
+      "year": 2016
+    },
+    "apple-apple-iphone-6-128-gb-1097": {
+      "name": "Apple iPhone 6 (128 GB)",
+      "year": 2014
+    },
+    "apple-apple-iphone-6s-plus-16-gb-26038": {
+      "name": "Apple iPhone 6s Plus (16 GB)",
+      "year": 2015
+    },
+    "apple-apple-iphone-5-16-gb-91": {
+      "name": "Apple iPhone 5 (16 GB)",
+      "year": 2012
+    },
+    "apple-apple-iphone-5c-16-gb-90": {
+      "name": "Apple iPhone 5c (16 GB)",
+      "year": 2013
+    },
+    "apple-apple-iphone-4-16-gb-138": {
+      "name": "Apple iPhone 4 (16 GB)",
+      "year": 2010
+    },
+    "apple-apple-iphone-16-512-gb-959781": {
+      "name": "Apple iPhone 16 (512 GB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-16-plus-256-gb-959954": {
+      "name": "Apple iPhone 16 Plus (256 GB)",
+      "year": 2024
+    },
+    "apple-apple-iphone-16-plus-512-gb-959955": {
+      "name": "Apple iPhone 16 Plus (512 GB)",
+      "year": 2024
+    }
+  }
+}

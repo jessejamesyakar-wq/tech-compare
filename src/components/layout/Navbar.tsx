@@ -125,6 +125,18 @@ export function Navbar() {
     }
   };
 
+  const categoryLabels: Record<string, string> = {
+    smartphones: t.catPhones || 'Akıllı Telefonlar',
+    laptops: t.catLaptops || 'Laptop & PC',
+    tvs: t.catTvs || 'Televizyonlar',
+    appliances: t.catAppliances || 'Ev ve Yaşam',
+    tablets: t.catTablets || 'Tabletler',
+    smartwatches: t.catSmartwatches || 'Akıllı Saatler',
+    headphones: t.catHeadphones || 'Ses & Kulaklık',
+    monitors: t.catMonitors || 'Monitörler',
+    consoles: t.catConsoles || 'Oyun Konsolları',
+  };
+
   // Helper for generating category-specific URLs
   const getProductUrl = (item: { category?: string; slug?: string; id?: string }) => {
     const slug = item.slug || item.id || '';
@@ -375,7 +387,7 @@ export function Navbar() {
                       </h4>
                       <p className="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5 font-medium">
                         <span className="uppercase font-black text-[9px] text-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 dark:text-emerald-400 px-1 py-0.2 rounded">
-                          {item.category}
+                          {categoryLabels[item.category] || item.category}
                         </span>
                         <span>•</span>
                         <span className="truncate">{item.brand}</span>

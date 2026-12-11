@@ -1,5 +1,14 @@
 const fs = require('fs');
 const path = require('path');
+const phoneYears = require('../src/lib/verifiedPhoneYears.json').records;
+function searchReleaseYear(p) {
+  const entry = phoneYears[p.id];
+  if (!entry) return p.releaseYear || undefined;
+  if (p.category !== 'smartphones' || p.brand !== 'Apple' || entry.name !== p.name) {
+    throw new Error('Review model year binding for ' + p.id);
+  }
+  return entry.year;
+}
 const { findCatalogIdentityConflicts } = require('./catalogIdentityCheck.cjs');
 const { checkCatalogImageEvidence, checkPendingImageEvidence } = require('./catalogImageEvidence.cjs');
 const { checkPendingCatalogData } = require('./catalogDataReview.cjs');
@@ -205,7 +214,7 @@ if (criticalErrors.length > 0) {
         // Static suggestions are for navigation, not a price feed.
         rating: p.rating,
         isPopular: !!p.isPopular,
-        releaseYear: p.releaseYear || undefined,
+        releaseYear: searchReleaseYear(p),
       });
     });
   });

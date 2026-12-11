@@ -43,6 +43,7 @@ async function main() {
     assert.equal(suggestion.slug, slug || id);
     assert.equal(suggestion.name, product.name);
     assert.equal(suggestion.category, category);
+    assert.equal(suggestion.releaseYear, data.getPublicProductById(id)?.releaseYear || undefined, id);
     assert.ok(!('basePrice' in suggestion), 'raw reference price in suggestions');
     if (suggestion.image?.startsWith('/')) assert.ok(existsSync('public' + suggestion.image), id);
     const pricing = evaluateProductPricing(product);
@@ -52,6 +53,8 @@ async function main() {
     if (!product.releaseYear) undated++;
   }
   assert.equal(index.length, active);
+  assert.equal(data.getPublicProductBySlug('apple-iphone-17-256-gb')?.releaseYear, 2025);
+  assert.equal(data.getPublicProductBySlug('apple-iphone-17e-512-gb')?.releaseYear, 2026);
   const originalFetch = globalThis.fetch;
   try {
     globalThis.fetch = async () => Response.json(index);
