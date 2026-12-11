@@ -7,8 +7,8 @@ import { Send, CheckCircle2, Mail, MessageSquare, User, AtSign, HelpCircle } fro
 
 export function ContactForm() {
   const searchParams = useSearchParams();
-  const subjectParam = searchParams.get('subject');
-  const productIdParam = searchParams.get('productId');
+  const subjectParam = searchParams?.get('subject');
+  const productIdParam = searchParams?.get('productId');
 
   const initialSubject = subjectParam === 'hatali-bilgi' ? 'Fiyat / Ürün Hatası Bildirimi' : 'Genel Soru / Öneri';
   const initialMessage = productIdParam ? `[Ürün Kodu: ${productIdParam}] Hakkında hatalı bilgi / fiyat bildirimi:\n` : '';

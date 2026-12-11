@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { PriceRepository } from '@/lib/db/priceRepository';
 import { PriceNormalizer } from '@/lib/pricing/priceNormalizer';
-import { getProductById } from '@/lib/data';
+import { getPublicProductById } from '@/lib/data';
 import { parseOfferDateToMs } from '@/lib/dateParsing';
 
 export async function GET(
@@ -10,7 +10,7 @@ export async function GET(
 ) {
   try {
     const { id } = await params;
-    const product = getProductById(id);
+    const product = getPublicProductById(id);
     if (!product) return NextResponse.json({ error: 'Ürün bulunamadı' }, { status: 404 });
     const rawPrices = await PriceRepository.getPricesForProduct(product.id);
     const viewList = PriceNormalizer.preparePriceViewList(rawPrices);

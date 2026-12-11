@@ -138,7 +138,7 @@ function SearchContent() {
                 maxLength={200}
                 value={queryInput}
                 onChange={(e) => setQueryInput(e.target.value)}
-                placeholder="Model, Marka, Özellik veya Fiyat Ara..."
+                placeholder="Model, marka veya kategori ara…"
                 className="w-full bg-slate-900/90 text-white text-base font-bold pl-12 pr-4 py-3.5 rounded-2xl border border-slate-700 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 shadow-inner"
               />
             </div>
@@ -310,6 +310,9 @@ function SearchContent() {
                       const isFresh = evaluated.status === 'fresh';
                       const isStale = evaluated.status === 'stale';
                       const priceVal = evaluated.value;
+                      if (priceVal === null) {
+                        return <span className="text-xs font-semibold text-slate-500 dark:text-slate-300">Güncel teklif doğrulanmadı</span>;
+                      }
 
                       return (
                         <>

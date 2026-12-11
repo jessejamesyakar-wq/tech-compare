@@ -126,7 +126,8 @@ export function getEligibleDirectOffers(rawOffers: StoreOffer[] = [], nowMs = Da
     if (!offer || !Number.isFinite(offer.price) || offer.price <= 0) continue;
 
     // Check inStock proof
-    if (offer.inStock !== true || ['out_of_stock', 'OUT_OF_STOCK', 'preorder', 'unknown'].includes(offer.stockStatus || '')) continue;
+    if (offer.inStock !== true || (offer.stockStatus !== undefined && offer.stockStatus !== 'in_stock')) continue;
+    if (offer.sourceType === 'unverified' || !offer.storeName?.trim()) continue;
 
     // Check search link
     const isSearch = isSearchUrl(offer.url, offer.isSearchLink);

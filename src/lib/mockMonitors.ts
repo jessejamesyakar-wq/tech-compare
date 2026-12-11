@@ -37,7 +37,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 400,
       "contrastRatio": "1200:1",
-      "hdrSupport": "DisplayHDR 400"
+      "hdrSupport": "DisplayHDR 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -119,6 +120,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 31500
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27up650p-w/computer+monitors-27up650p-w-109226122.html",
+        "checkedAt": "2026-12-11T23:20:19.948Z",
+        "scopeNote": "Icecat 27UP650P-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -640,7 +651,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "21:9",
       "brightnessNits": 400,
       "contrastRatio": "1000:1",
-      "hdrSupport": "DisplayHDR 400"
+      "hdrSupport": "DisplayHDR 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -732,6 +744,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/sg/consumer-monitors/ultrawide/34wq650-w/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wq650-w/computer+monitors-34wq650-w-100879426.html",
+        "checkedAt": "2026-12-11T23:20:20.657Z",
+        "scopeNote": "Icecat 34WQ650-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -14805,7 +14825,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 300,
       "contrastRatio": "1000:1",
-      "hdrSupport": "HDR Ready"
+      "hdrSupport": "HDR Ready",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -14887,6 +14908,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 49160
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27uk670-b/computer+monitors-8806098359349-27uk670-b-67799739.html",
+        "checkedAt": "2026-12-11T23:20:22.079Z",
+        "scopeNote": "Icecat 27UK670-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -16233,7 +16264,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 400,
       "contrastRatio": "1000:1",
-      "hdrSupport": "HDR10 / VESA DisplayHDR 400"
+      "hdrSupport": "HDR10 / VESA DisplayHDR 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -16337,6 +16369,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/ae/consumer-monitors/lg-27g610a-b",
         "checkedAt": "2026-09-20T04:40:41.494Z",
         "scopeNote": "Yalnız belirtilen alanlar exact LG ürün sayfasıyla kontrol edildi. Tipik parlaklık, GtG/MBR ve fiziksel bağlantılar ayrı tutuldu; tüm ürün/fiyat doğrulaması değildir. Year, üretici model yılıdır."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27g610a-b/computer+monitors-0195174134405-27+inch+ultragear+ips+qhd+1440p+200hz+1ms+gaming+monitor-135309363.html",
+        "checkedAt": "2026-12-11T23:20:22.800Z",
+        "scopeNote": "Icecat 27G610A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -17680,7 +17720,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 400,
       "contrastRatio": "1200:1",
-      "hdrSupport": "DisplayHDR 400"
+      "hdrSupport": "DisplayHDR 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -17772,6 +17813,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/us/monitors/lg-27up850k-w-4k-uhd-led-monitor",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27up850k-w/computer+monitors-27up850k-w-122866640.html",
+        "checkedAt": "2026-12-11T23:20:23.670Z",
+        "scopeNote": "Icecat 27UP850K-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -20190,7 +20239,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "21:9",
       "brightnessNits": 300,
       "contrastRatio": "3000:1",
-      "hdrSupport": "HDR10"
+      "hdrSupport": "HDR10",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -20272,6 +20322,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 21000
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wp75cp-b/computer+monitors-34wp75cp-b-109197393.html",
+        "checkedAt": "2026-12-11T23:20:24.402Z",
+        "scopeNote": "Icecat 34WP75CP-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -26399,7 +26459,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 350,
       "contrastRatio": "1000:1",
-      "hdrSupport": "HDR10"
+      "hdrSupport": "HDR10",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -26491,6 +26552,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/jp/monitors/4k-5k-monitors/32un880k-b/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32un880k-b/computer+monitors-32un880k-b-122745578.html",
+        "checkedAt": "2026-12-11T23:20:25.232Z",
+        "scopeNote": "Icecat 32UN880K-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -26529,7 +26598,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 400,
       "contrastRatio": "1200:1",
-      "hdrSupport": "DisplayHDR 400"
+      "hdrSupport": "DisplayHDR 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -26611,6 +26681,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 65220
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27up85np-w/computer+monitors-27up85np-w-109230691.html",
+        "checkedAt": "2026-12-11T23:20:25.980Z",
+        "scopeNote": "Icecat 27UP85NP-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -33095,7 +33175,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 400,
       "contrastRatio": "2500:1",
-      "hdrSupport": "DisplayHDR 400"
+      "hdrSupport": "DisplayHDR 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -33177,6 +33258,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 18500
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32uq750p-w/computer+monitors-32uq750p-w-112931670.html",
+        "checkedAt": "2026-12-11T23:20:27.579Z",
+        "scopeNote": "Icecat 32UQ750P-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -39428,7 +39519,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 450,
       "contrastRatio": "2000:1",
-      "hdrSupport": "DisplayHDR 600"
+      "hdrSupport": "DisplayHDR 600",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -39525,6 +39617,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/uhd-4k-5k/32u990a-s/",
         "checkedAt": "2026-09-20T03:08:27.056Z",
         "scopeNote": "Only the listed fields were checked against this exact LG model page. Prices, store offers, reviews, warranty, local availability and other fields are not verified by this correction. GtG/MBR and standard/overclock modes are distinct."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32u990a-s/computer+monitors-8806096632079-32u990a-s-133017133.html",
+        "checkedAt": "2026-12-11T23:20:29.883Z",
+        "scopeNote": "Icecat 32U990A-S. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -41471,7 +41571,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 400,
       "contrastRatio": "1300:1",
-      "hdrSupport": "DisplayHDR 400"
+      "hdrSupport": "DisplayHDR 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -41578,6 +41679,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/27g640a-b/",
         "checkedAt": "2026-09-20T03:43:53.624Z",
         "scopeNote": "Only the listed fields were checked against the exact model on LG UK. Brightness is typical, not peak HDR brightness; releaseYear records the manufacturer INFO/Year (Y25 or Y26). Other fields and all commercial data remain unverified."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27g640a-b/computer+monitors-8806096588642-27g640a-b-133017129.html",
+        "checkedAt": "2026-12-11T23:20:30.607Z",
+        "scopeNote": "Icecat 27G640A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -43996,7 +44105,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "21:9",
       "brightnessNits": 300,
       "contrastRatio": "4000:1",
-      "hdrSupport": "DisplayHDR 400"
+      "hdrSupport": "DisplayHDR 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -44101,6 +44211,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/34g630a-b/",
         "checkedAt": "2026-09-20T03:43:53.624Z",
         "scopeNote": "Only the listed fields were checked against the exact model on LG UK. Brightness is typical, not peak HDR brightness; releaseYear records the manufacturer INFO/Year (Y25 or Y26). Other fields and all commercial data remain unverified."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34g630a-b/computer+monitors-0195174043479-34g630a-b-130554726.html",
+        "checkedAt": "2026-12-11T23:20:32.112Z",
+        "scopeNote": "Icecat 34G630A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -44378,7 +44496,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "21:9",
       "brightnessNits": 450,
       "contrastRatio": "2000:1",
-      "hdrSupport": "DisplayHDR 600"
+      "hdrSupport": "DisplayHDR 600",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -44470,6 +44589,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/uhd-4k-5k/40u990a-w/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/40u990a-w/computer+monitors-0195174122365-40u990a-w-133017125.html",
+        "checkedAt": "2026-12-11T23:20:32.843Z",
+        "scopeNote": "Icecat 40U990A-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -48823,7 +48950,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 1000,
       "contrastRatio": "1500000:1",
-      "hdrSupport": "DisplayHDR True Black 400"
+      "hdrSupport": "DisplayHDR True Black 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -48915,6 +49043,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/de/monitore/gaming/27gs95qe-b/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gs95qe-b/computer+monitors-27gs95qe-b-118156367.html",
+        "checkedAt": "2026-12-11T23:20:34.300Z",
+        "scopeNote": "Icecat 27GS95QE-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -50395,7 +50531,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 1000,
       "contrastRatio": "1500000:1",
-      "hdrSupport": "DisplayHDR True Black 400"
+      "hdrSupport": "DisplayHDR True Black 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -50487,6 +50624,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/br/monitores/monitores-ultragear/27gx704a-b/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gx704a-b/computer+monitors-8806096626511-27gx704a-b-137790714.html",
+        "checkedAt": "2026-12-11T23:20:36.390Z",
+        "scopeNote": "Icecat 27GX704A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -54352,7 +54497,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "21:9",
       "brightnessNits": 1300,
       "contrastRatio": "1500000:1",
-      "hdrSupport": "DisplayHDR True Black 400"
+      "hdrSupport": "DisplayHDR True Black 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -54444,6 +54590,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/us/monitors/lg-34gs95qe-b-gaming-monitor",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34gs95qe-b/computer+monitors-8806084809421-34gs95qe-b-118157324.html",
+        "checkedAt": "2026-12-11T23:20:37.090Z",
+        "scopeNote": "Icecat 34GS95QE-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -54480,7 +54634,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 1300,
       "contrastRatio": "1500000:1",
-      "hdrSupport": "DisplayHDR True Black 400"
+      "hdrSupport": "DisplayHDR True Black 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -54572,6 +54727,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/jp/monitors/gaming-monitors/27gx700a-b/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gx700a-b/computer+monitors-27gx700a-b-137680986.html",
+        "checkedAt": "2026-12-11T23:20:37.818Z",
+        "scopeNote": "Icecat 27GX700A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -55317,7 +55480,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "21:9",
       "brightnessNits": 1300,
       "contrastRatio": "1500000:1",
-      "hdrSupport": "DisplayHDR True Black 400"
+      "hdrSupport": "DisplayHDR True Black 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -55409,6 +55573,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/jp/monitors/gaming-monitors/34gx90sa-w/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34gx90sa-w/computer+monitors-34gx90sa-w-131347477.html",
+        "checkedAt": "2026-12-11T23:20:38.590Z",
+        "scopeNote": "Icecat 34GX90SA-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -56309,7 +56481,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "21:9",
       "brightnessNits": 1300,
       "contrastRatio": "1500000:1",
-      "hdrSupport": "DisplayHDR True Black 400"
+      "hdrSupport": "DisplayHDR True Black 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -56401,6 +56574,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/34gx900a-b/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34gx900a-b/computer+monitors-34gx900a-b-132430463.html",
+        "checkedAt": "2026-12-11T23:20:40.250Z",
+        "scopeNote": "Icecat 34GX900A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -58137,7 +58318,8 @@ export const mockMonitors: Product[] = [
         "1x USB-C (65W PD)",
         "2x HDMI 2.1",
         "1x DisplayPort 1.4"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -58229,6 +58411,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/es/monitores/monitores-ultragear-gaming/45gx90sa-b/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/45gx90sa-b/computer+monitors-8806096429488-45gx90sa-b-130630150.html",
+        "checkedAt": "2026-12-11T23:20:41.844Z",
+        "scopeNote": "Icecat 45GX90SA-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -60448,7 +60638,8 @@ export const mockMonitors: Product[] = [
         "USB-C (upstream)",
         "2x USB 3.0 (downstream)",
         "Kulaklık/mikrofon çıkışı (4 kutuplu)"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -60569,6 +60760,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/27gx790b-b/",
         "checkedAt": "2026-09-20T04:40:41.494Z",
         "scopeNote": "Yalnız belirtilen alanlar exact LG ürün sayfasıyla kontrol edildi. Tipik parlaklık, GtG/MBR ve fiziksel bağlantılar ayrı tutuldu; tüm ürün/fiyat doğrulaması değildir. Year, üretici model yılıdır."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gx790b-b/computer+monitors-0195174137055-27-+lg+ultragear-+oled+gaming+monitor-+dual+mode+-720hz-hd-+540hz-qhd-+dp2.1-+black-140779302.html",
+        "checkedAt": "2026-12-11T23:20:42.566Z",
+        "scopeNote": "Icecat 27GX790B-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -62358,7 +62557,8 @@ export const mockMonitors: Product[] = [
       "aspectRatio": "16:9",
       "brightnessNits": 275,
       "contrastRatio": "1500000:1",
-      "hdrSupport": "DisplayHDR True Black 400"
+      "hdrSupport": "DisplayHDR True Black 400",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -62452,6 +62652,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/es/monitores/monitores-ultragear-gaming/32gs95uv-b/",
         "checkedAt": "2026-09-20T03:08:27.056Z",
         "scopeNote": "Only the listed fields were checked against this exact LG model page. Prices, store offers, reviews, release year, warranty, local availability and other fields are not verified by this correction. GtG/MBR and standard/overclock modes are distinct."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gs95uv-b/computer+monitors-8806096269695-32gs95uv-b-122359363.html",
+        "checkedAt": "2026-12-11T23:20:44.107Z",
+        "scopeNote": "Icecat 32GS95UV-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -65790,7 +65998,8 @@ export const mockMonitors: Product[] = [
       ],
       "vesaMount": "75x75 mm",
       "flickerSafe": true,
-      "readerMode": true
+      "readerMode": true,
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -65873,6 +66082,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 8900
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24mr400-b/computer+monitors-24mr400-b-116591584.html",
+        "checkedAt": "2026-12-11T23:20:44.816Z",
+        "scopeNote": "Icecat 24MR400-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -65916,7 +66135,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 1.4",
         "Kulaklık Çıkışı"
       ],
-      "vesaMount": "75x75 mm"
+      "vesaMount": "75x75 mm",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -65999,6 +66219,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 4700
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/25ms500-b/computer+monitors-8806096008935-25ms500-b-118639631.html",
+        "checkedAt": "2026-12-11T23:20:45.534Z",
+        "scopeNote": "Icecat 25MS500-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -66041,7 +66271,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI",
         "1x DisplayPort 1.2",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -66123,6 +66354,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 7000
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24gn53a-b/computer+monitors-8806091990594-24gn53a-b-95630803.html",
+        "checkedAt": "2026-12-11T23:20:46.232Z",
+        "scopeNote": "Icecat 24GN53A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -66293,7 +66534,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -66376,6 +66618,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 18500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wr50qk-b/computer+monitors-8806096197707-34wr50qk-b-122443278.html",
+        "checkedAt": "2026-12-11T23:20:47.649Z",
+        "scopeNote": "Icecat 34WR50QK-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -66419,7 +66671,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -66502,6 +66755,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 32450
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gn60r-b/computer+monitors-27gn60r-b-104853574.html",
+        "checkedAt": "2026-12-11T23:20:48.362Z",
+        "scopeNote": "Icecat 27GN60R-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -66543,7 +66806,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI",
         "1x D-Sub",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -66625,6 +66889,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 4480
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24u411b-b/computer+monitors-8806096834695-24u411b-b-146190335.html",
+        "checkedAt": "2026-12-11T23:20:49.066Z",
+        "scopeNote": "Icecat 24U411B-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -66785,7 +67059,8 @@ export const mockMonitors: Product[] = [
       "ports": [
         "1x HDMI",
         "1x D-Sub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -66868,6 +67143,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 18970
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/22mp410-b/computer+monitors-22mp410-b-95846387.html",
+        "checkedAt": "2026-12-11T23:20:50.464Z",
+        "scopeNote": "Icecat 22MP410-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -66907,7 +67192,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI",
         "1x D-Sub",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -66989,6 +67275,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 37460
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24mk430h-b/computer+monitors-8806098104000-24mk430h-b-51315059.html",
+        "checkedAt": "2026-12-11T23:20:51.177Z",
+        "scopeNote": "Icecat 24MK430H-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -67162,7 +67458,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "1x USB-C (90W PD)",
         "2x USB 3.0 Downstream"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -67245,6 +67542,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 35720
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/28mq780-b/computer+monitors-28mq780-b-97726009.html",
+        "checkedAt": "2026-12-11T23:20:52.606Z",
+        "scopeNote": "Icecat 28MQ780-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -67286,7 +67593,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI",
         "1x DisplayPort",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -67369,6 +67677,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 96550
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wp65g-b/computer+monitors-8806091090577-34wp65g-b-89502153.html",
+        "checkedAt": "2026-12-11T23:20:53.322Z",
+        "scopeNote": "Icecat 34WP65G-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -67410,7 +67728,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "USB 3.0 Hub",
         "4 Kutuplu Kulaklık (DTS HP:X)"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -67493,6 +67812,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 55000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gs95ue-b/computer+monitors-0195174074640-32gs95ue-b-118157323.html",
+        "checkedAt": "2026-12-11T23:20:54.028Z",
+        "scopeNote": "Icecat 32GS95UE-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -67536,7 +67865,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "USB Hub",
         "Optik Ses Çıkışı"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -67618,6 +67948,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 150290
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/45gs95qe-b/computer+monitors-8806084809384-45gs95qe-b-117908349.html",
+        "checkedAt": "2026-12-11T23:20:54.739Z",
+        "scopeNote": "Icecat 45GS95QE-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -67782,7 +68122,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "USB Hub",
         "SPDIF Optik Çıkış"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -67865,6 +68206,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 45000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/45gr95qe-b/computer+monitors-45gr95qe-b-107933666.html",
+        "checkedAt": "2026-12-11T23:20:56.149Z",
+        "scopeNote": "Icecat 45GR95QE-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -67906,7 +68257,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "1x USB-C (90W)",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -67989,6 +68341,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 37000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/45gr75dc-b/computer+monitors-8806084902917-ultragear-118154565.html",
+        "checkedAt": "2026-12-11T23:20:56.926Z",
+        "scopeNote": "Icecat 45GR75DC-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -68030,7 +68392,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "USB Hub",
         "DTS HP:X"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -68113,6 +68476,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 43000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/49gr85dc-b/computer+monitors-49gr85dc-107369432.html",
+        "checkedAt": "2026-12-11T23:20:57.648Z",
+        "scopeNote": "Icecat 49GR85DC-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -68155,7 +68528,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "USB Hub",
         "SPDIF Optik"
-      ]
+      ],
+      "hdmiPorts": 3
     },
     "storeOffers": [
       {
@@ -68238,6 +68612,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 47000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/48gq900-b/computer+monitors-48gq900-100732321.html",
+        "checkedAt": "2026-12-11T23:20:58.354Z",
+        "scopeNote": "Icecat 48GQ900-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -68282,7 +68666,8 @@ export const mockMonitors: Product[] = [
         "1x USB-C (90W)",
         "1x RJ45 LAN",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -68364,6 +68749,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 46000
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/38wr85qc-w/computer+monitors-38wr85qc-w-118632334.html",
+        "checkedAt": "2026-12-11T23:20:59.064Z",
+        "scopeNote": "Icecat 38WR85QC-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -68662,7 +69057,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "1x USB-C (85W PD)",
         "USB 3.0 Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -68745,6 +69141,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 50000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/49wl95c-we/computer+monitors-8806091221599-49wl95c-we-87423745.html",
+        "checkedAt": "2026-12-11T23:21:01.215Z",
+        "scopeNote": "Icecat 49WL95C-WE. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -68787,7 +69193,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4 (DSC)",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -68870,6 +69277,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 26500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gn950-b/computer+monitors-8806098724802-27gn950-b-77661165.html",
+        "checkedAt": "2026-12-11T23:21:01.926Z",
+        "scopeNote": "Icecat 27GN950-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -68913,7 +69330,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "USB Hub",
         "RGB Işıklandırma"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -68996,6 +69414,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 44000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/38gn950-b/computer+monitors-8806098724789-38gn950-b-79168992.html",
+        "checkedAt": "2026-12-11T23:21:02.648Z",
+        "scopeNote": "Icecat 38GN950-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -69041,7 +69469,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.4",
         "2x HDMI 2.0",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -69124,6 +69553,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 40000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wk95u-w/computer+monitors-8806098206131-34wk95u-w-46147489.html",
+        "checkedAt": "2026-12-11T23:21:03.489Z",
+        "scopeNote": "Icecat 34WK95U-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -69169,7 +69608,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -69252,6 +69692,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 24000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32un880p-b/computer+monitors-32un880p-b-108860484.html",
+        "checkedAt": "2026-12-11T23:21:04.194Z",
+        "scopeNote": "Icecat 32UN880P-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -69297,7 +69747,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "2x USB 3.0 Downstream"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -69379,6 +69830,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 23500
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32un880-b/computer+monitors-8806098724932-32un880-b-77661167.html",
+        "checkedAt": "2026-12-11T23:21:04.905Z",
+        "scopeNote": "Icecat 32UN880-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -69548,7 +70009,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI",
         "1x DP",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -69631,6 +70093,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 23000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32un88a-w/computer+monitors-32un88a-w-93564992.html",
+        "checkedAt": "2026-12-11T23:21:06.480Z",
+        "scopeNote": "Icecat 32UN88A-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -69675,7 +70147,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI 2.0",
         "USB 3.0 Hub",
         "Sphere Lighting RGB"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -69758,6 +70231,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 38500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34gp950g-b/computer+monitors-8806091365798-34gp950g-b-93224681.html",
+        "checkedAt": "2026-12-11T23:21:07.209Z",
+        "scopeNote": "Icecat 34GP950G-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -69802,7 +70285,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -69885,6 +70369,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 20000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27un880p-b/computer+monitors-ultrafine+ergo-108248588.html",
+        "checkedAt": "2026-12-11T23:21:07.927Z",
+        "scopeNote": "Icecat 27UN880P-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -69926,7 +70420,8 @@ export const mockMonitors: Product[] = [
         "1x USB-C (60W)",
         "2x HDMI",
         "1x DP"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -70009,6 +70504,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 19000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27un880-b/computer+monitors-8806091090713-27un880-b-87568271.html",
+        "checkedAt": "2026-12-11T23:21:08.648Z",
+        "scopeNote": "Icecat 27UN880-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -70050,7 +70555,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -70133,6 +70639,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 27000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34gk950f-b/computer+monitors-8806098251223-34gk950f-b-56877302.html",
+        "checkedAt": "2026-12-11T23:21:09.356Z",
+        "scopeNote": "Icecat 34GK950F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -70174,7 +70690,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -70257,6 +70774,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 20000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wp75c-b/computer+monitors-34wp75c-b-96801694.html",
+        "checkedAt": "2026-12-11T23:21:10.064Z",
+        "scopeNote": "Icecat 34WP75C-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -70302,7 +70829,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -70385,6 +70913,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 37000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/38wp85c-w/computer+monitors-38wp85c-w-92875898.html",
+        "checkedAt": "2026-12-11T23:21:10.814Z",
+        "scopeNote": "Icecat 38WP85C-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -70431,7 +70969,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -70514,6 +71053,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 42500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/38wq88c-w/computer+monitors-8806091600202-38wq88c-w-100694329.html",
+        "checkedAt": "2026-12-11T23:21:11.521Z",
+        "scopeNote": "Icecat 38WQ88C-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -70556,7 +71105,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.2",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -70639,6 +71189,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 33000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/38wk95c-w/computer+monitors-8806098110513-38wk95c-w-46147491.html",
+        "checkedAt": "2026-12-11T23:21:12.231Z",
+        "scopeNote": "Icecat 38WK95C-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -70681,7 +71241,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.2",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -70764,6 +71325,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 16500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27uk850-w/computer+monitors-8806098110322-27uk850-w-46147486.html",
+        "checkedAt": "2026-12-11T23:21:12.961Z",
+        "scopeNote": "Icecat 27UK850-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -70805,7 +71376,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -70888,6 +71460,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 18000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27ul850-w/computer+monitors-0719192625655-27ul850-w-66684578.html",
+        "checkedAt": "2026-12-11T23:21:13.666Z",
+        "scopeNote": "Icecat 27UL850-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -70930,7 +71512,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -71013,6 +71596,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 32000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34gn850-b/computer+monitors-8806098710287-34gn850-b-78509891.html",
+        "checkedAt": "2026-12-11T23:21:14.381Z",
+        "scopeNote": "Icecat 34GN850-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -71056,7 +71649,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -71139,6 +71733,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 15000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27up550p-w/computer+monitors-27up550p-w-109983297.html",
+        "checkedAt": "2026-12-11T23:21:15.089Z",
+        "scopeNote": "Icecat 27UP550P-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -71180,7 +71784,8 @@ export const mockMonitors: Product[] = [
         "1x USB-C (96W)",
         "2x HDMI",
         "1x DP"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -71262,6 +71867,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 14500
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27up550-w/computer+monitors-8806091402097-27up550-w-96242930.html",
+        "checkedAt": "2026-12-11T23:21:15.799Z",
+        "scopeNote": "Icecat 27UP550-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -71431,7 +72046,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -71514,6 +72130,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 20000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gp83b-b/computer+monitors-8806091490674-32gp83b-b-93984945.html",
+        "checkedAt": "2026-12-11T23:21:17.400Z",
+        "scopeNote": "Icecat 32GP83B-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -71558,7 +72184,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -71641,6 +72268,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 16000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32up550-w/computer+monitors-8806091366528-32up550-w-92342286.html",
+        "checkedAt": "2026-12-11T23:21:18.105Z",
+        "scopeNote": "Icecat 32UP550-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -71683,7 +72320,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -71766,6 +72404,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 19000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gn88a-b/computer+monitors-8806091990563-27gn88a-b-92265876.html",
+        "checkedAt": "2026-12-11T23:21:18.814Z",
+        "scopeNote": "Icecat 27GN88A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -71808,7 +72456,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB 3.0 Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -71891,6 +72540,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 17500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gp850-b/computer+monitors-8806091278838-27gp850-b-89731591.html",
+        "checkedAt": "2026-12-11T23:21:19.533Z",
+        "scopeNote": "Icecat 27GP850-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -71932,7 +72591,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -72014,6 +72674,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 19000
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wp65c-b/computer+monitors-8806091155825-34wp65c-b-89720971.html",
+        "checkedAt": "2026-12-11T23:21:20.244Z",
+        "scopeNote": "Icecat 34WP65C-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -72559,7 +73229,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -72642,6 +73313,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 24000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wn780-b/computer+monitors-8806091091031-34wn780-b-87044666.html",
+        "checkedAt": "2026-12-11T23:21:23.911Z",
+        "scopeNote": "Icecat 34WN780-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -72687,7 +73368,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -72770,6 +73452,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 22000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32ul750-w/computer+monitors-8806098487400-32ul750-w-69907494.html",
+        "checkedAt": "2026-12-11T23:21:24.629Z",
+        "scopeNote": "Icecat 32UL750-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -72812,7 +73504,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.2",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -72895,6 +73588,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 19500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gk850f-b/computer+monitors-8806098089741-32gk850f-b-50453202.html",
+        "checkedAt": "2026-12-11T23:21:25.329Z",
+        "scopeNote": "Icecat 32GK850F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -72937,7 +73640,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -73020,6 +73724,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 15000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gn650-b/computer+monitors-8806091156068-32gn650-b-89585383.html",
+        "checkedAt": "2026-12-11T23:21:26.033Z",
+        "scopeNote": "Icecat 32GN650-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -73060,7 +73774,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.2",
         "USB 3.0 Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -73143,6 +73858,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 17000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34uc79g-b/computer+monitors-8806087890495-34uc79g-b-33258972.html",
+        "checkedAt": "2026-12-11T23:21:26.744Z",
+        "scopeNote": "Icecat 34UC79G-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -73185,7 +73910,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -73268,6 +73994,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 19000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/35wn65c-b/computer+monitors-8806091007551-35wn65c-b-80163759.html",
+        "checkedAt": "2026-12-11T23:21:27.448Z",
+        "scopeNote": "Icecat 35WN65C-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -73309,7 +74045,8 @@ export const mockMonitors: Product[] = [
         "1x DisplayPort 1.2",
         "USB 3.0 Hub",
         "RGB Aydınlatma"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -73392,6 +74129,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 20000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gk850g-b/computer+monitors-8806098089765-32gk850g-b-40934749.html",
+        "checkedAt": "2026-12-11T23:21:28.572Z",
+        "scopeNote": "Icecat 32GK850G-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -73433,7 +74180,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -73516,6 +74264,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 19500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wl750-b/computer+monitors-8806098570935-34wl750-b.aeu-72572824.html",
+        "checkedAt": "2026-12-11T23:21:29.744Z",
+        "scopeNote": "Icecat 34WL750-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -73558,7 +74316,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -73640,6 +74399,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 14800
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32un500-w/computer+monitors-0719192642607-32un500-w-80425520.html",
+        "checkedAt": "2026-12-11T23:21:30.450Z",
+        "scopeNote": "Icecat 32UN500-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -73800,7 +74569,8 @@ export const mockMonitors: Product[] = [
       "ports": [
         "2x HDMI",
         "1x DP"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -73883,6 +74653,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 12500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gn550-b/computer+monitors-8806091068828-32gn550-b-87044649.html",
+        "checkedAt": "2026-12-11T23:21:31.844Z",
+        "scopeNote": "Icecat 32GN550-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -73924,7 +74704,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -74007,6 +74788,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 16000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27ul600-w/computer+monitors-8806098421084-27ul600-w-68248608.html",
+        "checkedAt": "2026-12-11T23:21:32.755Z",
+        "scopeNote": "Icecat 27UL600-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -74049,7 +74840,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -74141,6 +74933,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/jp/monitors/gaming-monitors/27gs65f-b/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gs65f-b/computer+monitors-8806096123195-27gs65f-b-123861820.html",
+        "checkedAt": "2026-12-11T23:21:33.487Z",
+        "scopeNote": "Icecat 27GS65F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -74183,7 +74983,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI 1.4",
         "1x DisplayPort 1.2",
         "USB 3.0 Hub"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -74265,6 +75066,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 18000
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34uc89g-b/computer+monitors-8806087413106-34uc89g-b-35875334.html",
+        "checkedAt": "2026-12-11T23:21:34.213Z",
+        "scopeNote": "Icecat 34UC89G-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -74429,7 +75240,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -74512,6 +75324,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 17500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wn650-w/computer+monitors-8806098724666-34wn650-w-79122642.html",
+        "checkedAt": "2026-12-11T23:21:34.922Z",
+        "scopeNote": "Icecat 34WN650-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -74553,7 +75375,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -74636,6 +75459,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 19000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wn700-b/computer+monitors-8806091075949-34wn700-b-80163758.html",
+        "checkedAt": "2026-12-11T23:21:35.638Z",
+        "scopeNote": "Icecat 34WN700-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -74681,7 +75514,8 @@ export const mockMonitors: Product[] = [
         "Kulaklık çıkışı (3 kutuplu)"
       ],
       "brightnessNits": 250,
-      "contrastRatio": "1000:1"
+      "contrastRatio": "1000:1",
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -74787,6 +75621,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/hk/monitors/ultrawide/29wq600-w/",
         "checkedAt": "2026-09-20T04:40:41.494Z",
         "scopeNote": "Yalnız belirtilen alanlar exact LG ürün sayfasıyla kontrol edildi. Tipik parlaklık, GtG/MBR ve fiziksel bağlantılar ayrı tutuldu; tüm ürün/fiyat doğrulaması değildir. Year, üretici model yılıdır."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/29wq600-w/computer+monitors-29wq600-w-108941485.html",
+        "checkedAt": "2026-12-11T23:21:36.404Z",
+        "scopeNote": "Icecat 29WQ600-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -74829,7 +75671,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -74912,6 +75755,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 15500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gn800-b/computer+monitors-8806091068651-27gn800-b-86515402.html",
+        "checkedAt": "2026-12-11T23:21:37.116Z",
+        "scopeNote": "Icecat 27GN800-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -74952,7 +75805,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -75044,6 +75898,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/jp/monitors/gaming-monitors/27gn65r-b/",
         "checkedAt": "2026-09-20T03:35:17.380Z",
         "scopeNote": "Only this exact model's monitor category is verified. LG product/support page opened. No specification, variant, price, review, stock, release year or warranty verification is implied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gn65r-b/computer+monitors-27gn65r-b-109648232.html",
+        "checkedAt": "2026-12-11T23:21:37.827Z",
+        "scopeNote": "Icecat 27GN65R-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -75085,7 +75947,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI",
         "1x DP",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -75168,6 +76031,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 14000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32qn650-b/computer+monitors-32qn650-b-86186894.html",
+        "checkedAt": "2026-12-11T23:21:38.549Z",
+        "scopeNote": "Icecat 32QN650-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -75206,7 +76079,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.2",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -75289,6 +76163,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 13000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27ud58-b/computer+monitors-8806087821628-27ud58-32756277.html",
+        "checkedAt": "2026-12-11T23:21:39.492Z",
+        "scopeNote": "Icecat 27UD58-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -75328,7 +76212,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI",
         "1x DisplayPort",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -75411,6 +76296,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 12000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gl63t-b/computer+monitors-27gl63t-b-75747261.html",
+        "checkedAt": "2026-12-11T23:21:40.197Z",
+        "scopeNote": "Icecat 27GL63T-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -75449,7 +76344,8 @@ export const mockMonitors: Product[] = [
       "ports": [
         "2x HDMI",
         "1x DP"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -75532,6 +76428,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 12500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gl650f-b/computer+monitors-8806098364312-27gl650f-b-99549156.html",
+        "checkedAt": "2026-12-11T23:21:40.910Z",
+        "scopeNote": "Icecat 27GL650F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -75572,7 +76478,8 @@ export const mockMonitors: Product[] = [
       "ports": [
         "2x HDMI",
         "1x DisplayPort"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -75655,6 +76562,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 16500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wk650-w/computer+monitors-8806098110469-34wk650-w-47624826.html",
+        "checkedAt": "2026-12-11T23:21:42.095Z",
+        "scopeNote": "Icecat 34WK650-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -75692,7 +76609,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -75775,6 +76693,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 18000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wr50qc-b/computer+monitors-34wr50qc-b-112542226.html",
+        "checkedAt": "2026-12-11T23:21:42.810Z",
+        "scopeNote": "Icecat 34WR50QC-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -75816,7 +76744,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -75899,6 +76828,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 14000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gn600-b/computer+monitors-8806091068613-32gn600-b-99549121.html",
+        "checkedAt": "2026-12-11T23:21:43.522Z",
+        "scopeNote": "Icecat 32GN600-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -75938,7 +76877,8 @@ export const mockMonitors: Product[] = [
       "ports": [
         "2x HDMI",
         "1x DP"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -76021,6 +76961,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 13500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gn650-b/computer+monitors-27gn650-b-89969998.html",
+        "checkedAt": "2026-12-11T23:21:44.219Z",
+        "scopeNote": "Icecat 27GN650-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -76063,7 +77013,8 @@ export const mockMonitors: Product[] = [
         "1x DP",
         "1x DVI-D",
         "USB Hub"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -76146,6 +77097,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 15000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/29ub67-b/computer+monitors-8806087350203-29ub67-b-26103070.html",
+        "checkedAt": "2026-12-11T23:21:44.921Z",
+        "scopeNote": "Icecat 29UB67-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -76187,7 +77148,8 @@ export const mockMonitors: Product[] = [
         "1x HDMI 2.0",
         "1x DP 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -76270,6 +77232,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 12000
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/29wp60g-b/computer+monitors-29wp60g-b-87328995.html",
+        "checkedAt": "2026-12-11T23:21:45.627Z",
+        "scopeNote": "Icecat 29WP60G-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -76312,7 +77284,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.4",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -76395,6 +77368,16 @@ export const mockMonitors: Product[] = [
         "date": "Ağustos 2026",
         "price": 9500
       }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24gn650-b/computer+monitors-0195174004531-24gn650-b-87966008.html",
+        "checkedAt": "2026-12-11T23:21:46.332Z",
+        "scopeNote": "Icecat 24GN650-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -76432,7 +77415,8 @@ export const mockMonitors: Product[] = [
         "2x HDMI 2.0",
         "1x DisplayPort 1.2",
         "Kulaklık"
-      ]
+      ],
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -76514,6 +77498,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 11500
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24ud58-b/computer+monitors-8806087854558-24ud58-b-33300202.html",
+        "checkedAt": "2026-12-11T23:21:47.075Z",
+        "scopeNote": "Icecat 24UD58-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -76716,7 +77710,8 @@ export const mockMonitors: Product[] = [
         "USB-C 65W PD x1"
       ],
       "heightAdjustable": true,
-      "vesaMount": "100x100 mm"
+      "vesaMount": "100x100 mm",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -76821,6 +77816,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/ultrawide/34wr55qk-b/",
         "checkedAt": "2026-09-20T03:08:27.056Z",
         "scopeNote": "Only the listed fields were checked against this exact LG model page. Prices, store offers, reviews, release year, warranty, local availability and other fields are not verified by this correction. GtG/MBR and standard/overclock modes are distinct."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wr55qk-b/computer+monitors-0195174097533-34wr55qk-b-122508287.html",
+        "checkedAt": "2026-12-11T23:21:47.992Z",
+        "scopeNote": "Icecat 34WR55QK-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -76863,7 +77866,8 @@ export const mockMonitors: Product[] = [
         "DisplayPort 1.4 x1"
       ],
       "heightAdjustable": true,
-      "vesaMount": "100x100 mm"
+      "vesaMount": "100x100 mm",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -76970,6 +77974,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/32g600a-b/",
         "checkedAt": "2026-09-20T03:08:27.056Z",
         "scopeNote": "Only the listed fields were checked against this exact LG model page. Prices, store offers, reviews, warranty, local availability and other fields are not verified by this correction. GtG/MBR and standard/overclock modes are distinct."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32g600a-b/computer+monitors-0195174131152-32g600a-b-135309360.html",
+        "checkedAt": "2026-12-11T23:21:48.704Z",
+        "scopeNote": "Icecat 32G600A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -77010,7 +78022,8 @@ export const mockMonitors: Product[] = [
         "HDMI x1",
         "DisplayPort 1.4 x1"
       ],
-      "vesaMount": "100x100 mm"
+      "vesaMount": "100x100 mm",
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -77115,6 +78128,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/jp/monitors/gaming-monitors/24g411a-b/",
         "checkedAt": "2026-09-20T03:08:27.056Z",
         "scopeNote": "Only the listed fields were checked against this exact LG model page. Prices, store offers, reviews, warranty, local availability and other fields are not verified by this correction. GtG/MBR and standard/overclock modes are distinct."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24g411a-b/computer+monitors-0195174131312-24g411a-b-133017130.html",
+        "checkedAt": "2026-12-11T23:21:49.421Z",
+        "scopeNote": "Icecat 24G411A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -77145,7 +78166,8 @@ export const mockMonitors: Product[] = [
       "resolution": "1920x1080 (FHD)",
       "panelType": "IPS",
       "refreshRateHz": 300,
-      "responseTimeMs": 1
+      "responseTimeMs": 1,
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -77244,6 +78266,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/jp/monitors/gaming-monitors/25g550b-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/25g550b-b/computer+monitors-25g550b-b-145158261.html",
+        "checkedAt": "2026-12-11T23:21:50.122Z",
+        "scopeNote": "Icecat 25G550B-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -77274,7 +78304,8 @@ export const mockMonitors: Product[] = [
       "resolution": "1920x1080 (FHD)",
       "panelType": "IPS",
       "refreshRateHz": 240,
-      "responseTimeMs": 1
+      "responseTimeMs": 1,
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -77373,6 +78404,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/br/monitores/monitores-ultragear/27g440a-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27g440a-b/computer+monitors-27g440a-b-138370734.html",
+        "checkedAt": "2026-12-11T23:21:50.841Z",
+        "scopeNote": "Icecat 27G440A-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -77405,7 +78444,8 @@ export const mockMonitors: Product[] = [
       "panelType": "IPS",
       "refreshRateHz": 100,
       "responseTimeMs": 5,
-      "brightnessNits": 250
+      "brightnessNits": 250,
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -77506,6 +78546,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/tr/monitor/uhd-4k-5k/29u531a-w/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/29u531a-w/computer+monitors-8806096525630-29u531a-133737069.html",
+        "checkedAt": "2026-12-11T23:21:51.543Z",
+        "scopeNote": "Icecat 29U531A-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -77923,7 +78971,8 @@ export const mockMonitors: Product[] = [
       "panelType": "VA",
       "refreshRateHz": 180,
       "responseTimeMs": 5,
-      "contrastRatio": "3000:1"
+      "contrastRatio": "3000:1",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -78024,6 +79073,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/27gs50f-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gs50f-b/computer+monitors-27gs50f-b-118156362.html",
+        "checkedAt": "2026-12-11T23:21:54.415Z",
+        "scopeNote": "Icecat 27GS50F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -78051,7 +79108,8 @@ export const mockMonitors: Product[] = [
     "specs": {
       "screenSizeInches": 23.6,
       "resolution": "1920x1080 (FHD)",
-      "panelType": "TN"
+      "panelType": "TN",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -78148,6 +79206,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/es/monitores3/monitores-gaming/24gl600f-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. Refresh/response omitted: Spanish marketing mixes overclock and MBR labels; no unqualified GtG or normal-Hz claim copied."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24gl600f-b/computer+monitors-8806098421145-24gl600f-b-66665152.html",
+        "checkedAt": "2026-12-11T23:21:55.121Z",
+        "scopeNote": "Icecat 24GL600F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -78180,7 +79246,8 @@ export const mockMonitors: Product[] = [
       "panelType": "IPS",
       "refreshRateHz": 144,
       "responseTimeMs": 1,
-      "brightnessNits": 300
+      "brightnessNits": 300,
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -78281,6 +79348,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/in/monitors/gaming/24gn65r-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24gn65r-b/computer+monitors-8806087080995-24gn65r-b-109648229.html",
+        "checkedAt": "2026-12-11T23:21:55.843Z",
+        "scopeNote": "Icecat 24GN65R-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -78451,7 +79526,8 @@ export const mockMonitors: Product[] = [
       "resolution": "1920x1080 (FHD)",
       "panelType": "IPS",
       "refreshRateHz": 300,
-      "responseTimeMs": 1
+      "responseTimeMs": 1,
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -78550,6 +79626,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/27g550b-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27g550b-b/computer+monitors-27g550b-b-148446435.html",
+        "checkedAt": "2026-12-11T23:21:57.284Z",
+        "scopeNote": "Icecat 27G550B-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -78842,7 +79926,8 @@ export const mockMonitors: Product[] = [
       "screenSizeInches": 31.5,
       "resolution": "3840x2160 (UHD)",
       "panelType": "IPS",
-      "brightnessNits": 400
+      "brightnessNits": 400,
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -78940,6 +80025,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/es/monitores/myview-smart-monitor/32sr85u-w/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32sr85u-w/computer+monitors-0195174068687-myview+smart-120235143.html",
+        "checkedAt": "2026-12-11T23:21:59.393Z",
+        "scopeNote": "Icecat 32SR85U-W. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -79101,7 +80194,8 @@ export const mockMonitors: Product[] = [
       "panelType": "IPS",
       "refreshRateHz": 200,
       "responseTimeMs": 1,
-      "hdrSupport": "HDR10"
+      "hdrSupport": "HDR10",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -79201,6 +80295,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/br/monitores/monitores-ultragear/27g523b-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27g523b-b/computer+monitors-27g523b-b-147250680.html",
+        "checkedAt": "2026-12-11T23:22:00.915Z",
+        "scopeNote": "Icecat 27G523B-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -79233,7 +80335,8 @@ export const mockMonitors: Product[] = [
       "panelType": "IPS",
       "refreshRateHz": 100,
       "responseTimeMs": 5,
-      "aspectRatio": "21:9"
+      "aspectRatio": "21:9",
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -79333,6 +80436,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/es/monitores/monitores-ultrawide/29wq500-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/29wq500-b/computer+monitors-8806096191750-29wq500-109983298.html",
+        "checkedAt": "2026-12-11T23:22:01.632Z",
+        "scopeNote": "Icecat 29WQ500-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -79363,7 +80474,8 @@ export const mockMonitors: Product[] = [
       "resolution": "1920x1080 (FHD)",
       "panelType": "IPS",
       "refreshRateHz": 144,
-      "responseTimeMs": 1
+      "responseTimeMs": 1,
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -79472,6 +80584,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/us/monitors/lg-24gn60r-b-gaming-monitor",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Size read on LG India; 144 Hz and GtG also confirmed by LG US indexed exact-model product page."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24gn60r-b/computer+monitors-24gn60r-b-105003366.html",
+        "checkedAt": "2026-12-11T23:22:02.359Z",
+        "scopeNote": "Icecat 24GN60R-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -79502,7 +80622,8 @@ export const mockMonitors: Product[] = [
       "resolution": "1920x1080 (FHD)",
       "panelType": "VA",
       "refreshRateHz": 165,
-      "responseTimeMs": 5
+      "responseTimeMs": 5,
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -79602,6 +80723,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/24gq50f-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24gq50f-b/computer+monitors-24gq50f-b-99773551.html",
+        "checkedAt": "2026-12-11T23:22:03.070Z",
+        "scopeNote": "Icecat 24GQ50F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -79637,7 +80766,8 @@ export const mockMonitors: Product[] = [
       "brightnessNits": 300,
       "contrastRatio": "3000:1",
       "aspectRatio": "21:9",
-      "usbTypeCPowerWatts": 65
+      "usbTypeCPowerWatts": 65,
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -79741,6 +80871,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/in/monitors/ultrawide/34wr55qc-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/34wr55qc-b/computer+monitors-34wr55qc-b-117919847.html",
+        "checkedAt": "2026-12-11T23:22:03.776Z",
+        "scopeNote": "Icecat 34WR55QC-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -79772,7 +80910,8 @@ export const mockMonitors: Product[] = [
       "panelType": "IPS",
       "refreshRateHz": 180,
       "responseTimeMs": 1,
-      "hdrSupport": "HDR10"
+      "hdrSupport": "HDR10",
+      "hdmiPorts": 1
     },
     "storeOffers": [
       {
@@ -79872,6 +81011,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/mx/monitores/monitores-gaming/27gs60f-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27gs60f-b/computer+monitors-27gs60f-b-118156363.html",
+        "checkedAt": "2026-12-11T23:22:04.487Z",
+        "scopeNote": "Icecat 27GS60F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -79905,7 +81052,8 @@ export const mockMonitors: Product[] = [
       "refreshRateHz": 165,
       "responseTimeMs": 5,
       "brightnessNits": 300,
-      "contrastRatio": "3000:1"
+      "contrastRatio": "3000:1",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -80006,6 +81154,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/32gn500-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/32gn500-b/computer+monitors-8806091068996-32gn500-b-86186893.html",
+        "checkedAt": "2026-12-11T23:22:05.193Z",
+        "scopeNote": "Icecat 32GN500-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -80037,7 +81193,8 @@ export const mockMonitors: Product[] = [
       "panelType": "VA",
       "refreshRateHz": 180,
       "responseTimeMs": 5,
-      "contrastRatio": "3000:1"
+      "contrastRatio": "3000:1",
+      "hdmiPorts": 2
     },
     "storeOffers": [
       {
@@ -80138,6 +81295,14 @@ export const mockMonitors: Product[] = [
         "sourceUrl": "https://www.lg.com/uk/monitors/gaming/24gs50f-b/",
         "checkedAt": "2026-09-20T04:07:43.224Z",
         "scopeNote": "Only listed fields checked for this exact LG model. Other old TV specifications archived, not carried forward. Brightness is typical; responseTimeMs uses GtG where explicitly stated, never MBR. Release year only changed when manufacturer INFO/Year was read. No price, stock, review, image or warranty verification implied. "
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/24gs50f-b/computer+monitors-8806096090701-24gs50f-b-118156357.html",
+        "checkedAt": "2026-12-11T23:22:05.904Z",
+        "scopeNote": "Icecat 24GS50F-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },
@@ -80429,7 +81594,7 @@ export const mockMonitors: Product[] = [
       "refreshRateHz": 75,
       "responseTimeMs": 5,
       "displayPort": "1.2",
-      "hdmiPorts": 1,
+      "hdmiPorts": 2,
       "vgaPorts": 1,
       "vesaMount": "75x75",
       "tilt": true,
@@ -80522,6 +81687,16 @@ export const mockMonitors: Product[] = [
       {
         "date": "Ağustos 2026",
         "price": 15000
+      }
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/27mp450p-b/computer+monitors-27mp450p-b-109246049.html",
+        "checkedAt": "2026-12-11T23:22:08.043Z",
+        "scopeNote": "Icecat 27MP450P-B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
       }
     ]
   },

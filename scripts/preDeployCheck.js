@@ -202,7 +202,7 @@ if (criticalErrors.length > 0) {
         brand: p.brand,
         category: p.category,
         image: p.image || (Array.isArray(p.images) ? p.images[0] : ''),
-        basePrice: p.basePrice || 0,
+        // Static suggestions are for navigation, not a price feed.
         rating: p.rating,
         isPopular: !!p.isPopular,
         releaseYear: p.releaseYear || undefined,

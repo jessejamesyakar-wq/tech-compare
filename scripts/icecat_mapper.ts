@@ -77,7 +77,7 @@ export function parseIcecatPayload(data: any, lang: string = 'tr'): MappedIcecat
 
   const title = general.Title || general.ProductName || '';
   const brand = general.Brand || '';
-  const productCode = general.ProductCode || '';
+  const productCode = general.BrandPartCode || general.ProductCode || '';
   const gtin = Array.isArray(general.GTIN) ? general.GTIN[0] : general.GTIN;
   const icecatId = general.IcecatId || general.ProductID;
 

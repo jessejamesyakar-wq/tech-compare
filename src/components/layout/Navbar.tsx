@@ -383,12 +383,9 @@ export function Navbar() {
                     </div>
                   </div>
 
-                  <div className="text-right shrink-0">
-                    <span className="text-slate-700 dark:text-slate-300 text-xs font-black block tabular-nums">
-                      {Number.isFinite(item.basePrice) && item.basePrice > 0 ? `₺${item.basePrice.toLocaleString('tr-TR')}` : h("Fiyat yok")}
-                    </span>
-                    <span className="block text-[10px] text-slate-500 font-medium">{h('Katalog referansı')}</span>
-                  </div>
+                  <span className="shrink-0 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+                    {h('İncele')}
+                  </span>
                 </Link>
               ))}
             </div>

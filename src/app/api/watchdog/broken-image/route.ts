@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { requireMaintenanceAccess } from '@/lib/security/maintenanceAuth';
 import { autoFetchAndSaveProductImage } from '@/lib/productImagePipeline';
 import { saveAnomaly } from '@/lib/ai/learningHub';
-import { getProductById } from '@/lib/data';
+import { getPublicProductById } from '@/lib/data';
 
 export async function POST(req: NextRequest) {
   const denied = requireMaintenanceAccess(req, 'cron');
@@ -15,7 +15,7 @@ export async function POST(req: NextRequest) {
         typeof failedSrc !== 'string' || failedSrc.length > 2048) {
       return NextResponse.json({ success: false, error: 'Geçersiz ürün veya görsel' }, { status: 400 });
     }
-    const product = getProductById(productId);
+    const product = getPublicProductById(productId);
     if (!product || product.image !== failedSrc) {
       return NextResponse.json({ success: false, error: 'Katalog görseli eşleşmedi' }, { status: 400 });
     }

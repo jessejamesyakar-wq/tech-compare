@@ -32,10 +32,11 @@ export async function GET(request: NextRequest) {
         slug: p.slug,
         rating: p.rating,
         isPopular: p.isPopular,
-        basePrice: p.basePrice,
+        basePrice: evaluated.displayMode === 'catalog_reference' ? evaluated.displayPrice : null,
         currentPrice: evaluated.currentPrice,
         lastSeenPrice: evaluated.lastSeenPrice,
         displayPrice: evaluated.displayPrice,
+        displayMode: evaluated.displayMode,
         priceStatus: evaluated.priceStatus,
         statusLabel: evaluated.statusLabel,
         lastCheckedAt: evaluated.lastCheckedAt,
@@ -46,7 +47,7 @@ export async function GET(request: NextRequest) {
 
     return NextResponse.json(lightweight, {
       headers: {
-        'Cache-Control': 'public, s-maxage=120, stale-while-revalidate=300',
+        'Cache-Control': 'no-store',
       },
     });
   } catch (error) {

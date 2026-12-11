@@ -9,6 +9,7 @@ import { mockMonitors as monitorProducts } from './mockMonitors';
 import { mockConsoles as consoleProducts } from './mockConsoles';
 import type { Product, Smartphone, TVProduct, LaptopProduct, ApplianceProduct, FilterOptions } from './types';
 import { getStoredProducts } from './adminData';
+import { indexProduct, rankProducts, type SearchEntry } from './catalogSearch';
 import { compareListingProducts, getCatalogDisplayPrices } from './catalogListing';
 import { projectPhoneSpecs } from './smartphoneSpecFields';
 import { isEligibleForLivePriceComparison, isHistoricalRetroModel, getProductReleaseYear } from './releaseYearFilter';
@@ -116,16 +117,70 @@ const EXACT_PRODUCT_ALIASES: Record<string, string> = {
   'msi-claw-a1m-089tr': 'msi-msi-claw-a1m-intel-core-ultra-7-155h-1-tb-a1m-089tr-918423'
 };
 
+// The store replaces its array on save, delete and reset. Cache against that
+// reference, not a fresh filter result. Never resolve an excluded slug as an alias.
+let snapshot: Product[] | undefined;
+let visible: Product[] = [];
+const excludedKeys = new Set<string>();
+const exactIds = new Map<string, Product>();
+const exactSlugs = new Map<string, Product>();
+function publicProducts(): Product[] {
+  const raw = getStoredProducts();
+  if (raw !== snapshot) {
+    exactIds.clear();
+    exactSlugs.clear();
+    excludedKeys.clear();
+    visible = raw.filter(product => {
+      const blocked = isCanonicalExcluded(product.id) || isCanonicalExcluded(product.slug);
+      const id = product.id.toLowerCase();
+      const slug = (product.slug || product.id).toLowerCase();
+      if (blocked) {
+        excludedKeys.add(id);
+        excludedKeys.add(slug);
+      } else {
+        exactIds.set(id, product);
+        exactSlugs.set(slug, product);
+      }
+      return !blocked;
+    });
+    snapshot = raw;
+  }
+  return visible;
+}
+
+// Internal source reviews need exact access to archived identifiers, never
+// through a fuzzy alias. User-facing product routes use getPublicProductById.
 export function getProductById(id: string): Product | null {
+  if (!id) return null;
+  publicProducts();
+  const key = decodeProductId(id);
+  if (excludedKeys.has(key)) {
+    return getStoredProducts().find(p => p.id === key || p.slug === key) ?? null;
+  }
+  return getPublicProductById(id);
+}
+
+// Some capacity-specific IDs equal another product's URL slug.
+// API requests identify an ID; category page parameters identify a slug.
+export function getPublicProductById(id: string): Product | null {
+  return resolvePublicProduct(id, 'id');
+}
+
+export function getPublicProductBySlug(slug: string): Product | null {
+  return resolvePublicProduct(slug, 'slug');
+}
+
+function resolvePublicProduct(id: string, kind: 'id' | 'slug'): Product | null {
   if (!id) return null;
 
   const decoded = decodeProductId(id);
-  const all = getStoredProducts();
+  const all = publicProducts();
 
-  // Pass 1: Exact ID or Slug match
-  let found = all.find(
-    (p) => p.id.toLowerCase() === decoded || (p.slug && p.slug.toLowerCase() === decoded)
-  );
+  if (!decoded || excludedKeys.has(decoded)) return null;
+  // Resolve the canonical ID or slug before any punctuation-insensitive fallback.
+  let found = kind === 'id'
+    ? exactIds.get(decoded) ?? exactSlugs.get(decoded)
+    : exactSlugs.get(decoded) ?? exactIds.get(decoded);
 
   // Pass 2: Dash / Underscore normalized match
   if (!found) {
@@ -238,7 +293,11 @@ export function toCatalogProduct<T extends Product>(p: T): T {
       url: o.url,
       inStock: o.inStock,
       isSearchLink: o.isSearchLink,
-      lastCheckedAt: o.lastCheckedAt || (o as any).verifiedAt
+      stockStatus: o.stockStatus,
+      sourceType: o.sourceType,
+      variantId: o.variantId,
+      variantName: o.variantName,
+      lastCheckedAt: o.lastCheckedAt || o.verifiedAt
     })),
     // Preserve observed dates and missing values. A list projection cannot create evidence.
     fieldSources: p.fieldSources?.map((source) => ({ ...source, fields: [...source.fields] })),
@@ -284,11 +343,11 @@ export function toCatalogProduct<T extends Product>(p: T): T {
 
 // Aggregate all products across categories with local storage override support
 export async function getAllProducts(): Promise<Product[]> {
-  return deduplicateProducts(getStoredProducts());
+  return deduplicateProducts(publicProducts());
 }
 
 export async function getAllSmartphones(): Promise<Smartphone[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all.filter((p) => p.category === 'smartphones') as Smartphone[];
 }
 
@@ -298,7 +357,7 @@ export async function getCatalogSmartphones(): Promise<Smartphone[]> {
 }
 
 export async function getAllTVs(): Promise<TVProduct[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all.filter((p) => p.category === 'tvs') as TVProduct[];
 }
 
@@ -308,7 +367,7 @@ export async function getCatalogTVs(): Promise<TVProduct[]> {
 }
 
 export async function getAllLaptops(): Promise<LaptopProduct[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all.filter((p) => p.category === 'laptops') as LaptopProduct[];
 }
 
@@ -318,7 +377,7 @@ export async function getCatalogLaptops(): Promise<LaptopProduct[]> {
 }
 
 export async function getAllAppliances(): Promise<ApplianceProduct[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all.filter((p) => p.category === 'appliances') as ApplianceProduct[];
 }
 
@@ -328,171 +387,51 @@ export async function getCatalogAppliances(): Promise<ApplianceProduct[]> {
 }
 
 export async function findProductByIdSafe(id: string | number): Promise<Product | undefined> {
-  const p = getProductById(String(id));
+  const p = getPublicProductBySlug(String(id));
   return p ?? undefined;
 }
 
 export async function getSmartphoneById(id: string): Promise<Smartphone | undefined> {
-  const decoded = decodeProductId(id);
-  const all = getStoredProducts();
-  const alphaKey = (s: string) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const searchAlpha = alphaKey(decoded);
-
-  const found = all.find(
-    (p) =>
-      p.category === 'smartphones' &&
-      (p.id.toLowerCase() === decoded ||
-        p.slug.toLowerCase() === decoded ||
-        p.slug.toLowerCase().replace(/_/g, '-') === decoded.replace(/_/g, '-') ||
-        p.name.toLowerCase() === decoded ||
-        (searchAlpha && (alphaKey(p.slug) === searchAlpha || alphaKey(p.id) === searchAlpha)))
-  );
-  if (found) return found as Smartphone;
   const safeProd = await findProductByIdSafe(id);
   return safeProd?.category === 'smartphones' ? (safeProd as Smartphone) : undefined;
 }
 
 export async function getTabletById(id: string): Promise<Product | undefined> {
-  const decoded = decodeProductId(id);
-  const all = getStoredProducts();
-  const alphaKey = (s: string) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const searchAlpha = alphaKey(decoded);
-
-  const found = all.find(
-    (p) =>
-      p.category === 'tablets' &&
-      (p.id.toLowerCase() === decoded ||
-        p.slug.toLowerCase() === decoded ||
-        p.slug.toLowerCase().replace(/_/g, '-') === decoded.replace(/_/g, '-') ||
-        p.name.toLowerCase() === decoded ||
-        (searchAlpha && (alphaKey(p.slug) === searchAlpha || alphaKey(p.id) === searchAlpha)))
-  );
-  if (found) return found;
   const safeProd = await findProductByIdSafe(id);
   return safeProd?.category === 'tablets' ? safeProd : undefined;
 }
 
 export async function getSmartwatchById(id: string): Promise<Product | undefined> {
-  const decoded = decodeProductId(id);
-  const all = getStoredProducts();
-  const alphaKey = (s: string) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const searchAlpha = alphaKey(decoded);
-
-  const found = all.find(
-    (p) =>
-      p.category === 'smartwatches' &&
-      (p.id.toLowerCase() === decoded ||
-        p.slug.toLowerCase() === decoded ||
-        p.slug.toLowerCase().replace(/_/g, '-') === decoded.replace(/_/g, '-') ||
-        p.name.toLowerCase() === decoded ||
-        (searchAlpha && (alphaKey(p.slug) === searchAlpha || alphaKey(p.id) === searchAlpha)))
-  );
-  if (found) return found;
   const safeProd = await findProductByIdSafe(id);
   return safeProd?.category === 'smartwatches' ? safeProd : undefined;
 }
 
 export async function getHeadphoneById(id: string): Promise<Product | undefined> {
-  const decoded = decodeProductId(id);
-  const all = getStoredProducts();
-  const alphaKey = (s: string) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const searchAlpha = alphaKey(decoded);
-
-  const found = all.find(
-    (p) =>
-      p.category === 'headphones' &&
-      (p.id.toLowerCase() === decoded ||
-        p.slug.toLowerCase() === decoded ||
-        p.slug.toLowerCase().replace(/_/g, '-') === decoded.replace(/_/g, '-') ||
-        p.name.toLowerCase() === decoded ||
-        (searchAlpha && (alphaKey(p.slug) === searchAlpha || alphaKey(p.id) === searchAlpha)))
-  );
-  if (found) return found;
   const safeProd = await findProductByIdSafe(id);
   return safeProd?.category === 'headphones' ? safeProd : undefined;
 }
 
 export async function getConsoleById(id: string): Promise<Product | undefined> {
-  const decoded = decodeProductId(id);
-  const all = getStoredProducts();
-  const alphaKey = (s: string) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const searchAlpha = alphaKey(decoded);
-
-  const found = all.find(
-    (p) =>
-      p.category === 'consoles' &&
-      (p.id.toLowerCase() === decoded ||
-        p.slug.toLowerCase() === decoded ||
-        p.slug.toLowerCase().replace(/_/g, '-') === decoded.replace(/_/g, '-') ||
-        p.name.toLowerCase() === decoded ||
-        (searchAlpha && (alphaKey(p.slug) === searchAlpha || alphaKey(p.id) === searchAlpha)))
-  );
-  if (found) return found;
   const safeProd = await findProductByIdSafe(id);
   return safeProd?.category === 'consoles' ? safeProd : undefined;
 }
 
 export async function getMonitorById(id: string): Promise<Product | undefined> {
-  const decoded = decodeProductId(id);
-  const all = getStoredProducts();
-  const alphaKey = (s: string) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const searchAlpha = alphaKey(decoded);
-
-  const found = all.find(
-    (p) =>
-      p.category === 'monitors' &&
-      (p.id.toLowerCase() === decoded ||
-        p.slug.toLowerCase() === decoded ||
-        p.slug.toLowerCase().replace(/_/g, '-') === decoded.replace(/_/g, '-') ||
-        p.name.toLowerCase() === decoded ||
-        (searchAlpha && (alphaKey(p.slug) === searchAlpha || alphaKey(p.id) === searchAlpha)))
-  );
-  if (found) return found;
   const safeProd = await findProductByIdSafe(id);
   return safeProd?.category === 'monitors' ? safeProd : undefined;
 }
 
 export async function getTVById(id: string): Promise<TVProduct | undefined> {
-  const product = getProductById(id);
+  const product = getPublicProductBySlug(id);
   return product?.category === 'tvs' ? product as TVProduct : undefined;
 }
 
 export async function getLaptopById(id: string): Promise<LaptopProduct | undefined> {
-  const decoded = decodeProductId(id);
-  const all = getStoredProducts();
-  const alphaKey = (s: string) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const searchAlpha = alphaKey(decoded);
-
-  const found = all.find(
-    (p) =>
-      p.category === 'laptops' &&
-      (p.id.toLowerCase() === decoded ||
-        p.slug.toLowerCase() === decoded ||
-        p.slug.toLowerCase().replace(/_/g, '-') === decoded.replace(/_/g, '-') ||
-        p.name.toLowerCase() === decoded ||
-        (searchAlpha && (alphaKey(p.slug) === searchAlpha || alphaKey(p.id) === searchAlpha)))
-  ) as LaptopProduct | undefined;
-  if (found) return found;
   const safeProd = await findProductByIdSafe(id);
   return safeProd?.category === 'laptops' ? (safeProd as LaptopProduct) : undefined;
 }
 
 export async function getApplianceById(id: string): Promise<ApplianceProduct | undefined> {
-  const decoded = decodeProductId(id);
-  const all = getStoredProducts();
-  const alphaKey = (s: string) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const searchAlpha = alphaKey(decoded);
-
-  const found = all.find(
-    (p) =>
-      p.category === 'appliances' &&
-      (p.id.toLowerCase() === decoded ||
-        p.slug.toLowerCase() === decoded ||
-        p.slug.toLowerCase().replace(/_/g, '-') === decoded.replace(/_/g, '-') ||
-        p.name.toLowerCase() === decoded ||
-        (searchAlpha && (alphaKey(p.slug) === searchAlpha || alphaKey(p.id) === searchAlpha)))
-  ) as ApplianceProduct | undefined;
-  if (found) return found;
   const safeProd = await findProductByIdSafe(id);
   return safeProd?.category === 'appliances' ? (safeProd as ApplianceProduct) : undefined;
 }
@@ -508,7 +447,7 @@ export async function getFeaturedAppliances(): Promise<ApplianceProduct[]> {
 }
 
 export async function getFeaturedProducts(): Promise<Product[]> {
-  const all = getStoredProducts();
+  const all = publicProducts();
   return all.filter((p) => p.isFeatured || p.isPopular);
 }
 
@@ -519,7 +458,9 @@ export async function getAllBrands(): Promise<string[]> {
 }
 
 export async function filterSmartphones(options: FilterOptions): Promise<Smartphone[]> {
-  let phones = await getAllSmartphones();
+  // Internal review filters include every stored record (including archived
+  // identities). Public lists and product pages use the canonical catalog.
+  let phones = getStoredProducts().filter((p): p is Smartphone => p.category === 'smartphones');
   const prices = getCatalogDisplayPrices(phones);
 
   if (options.brand && options.brand.length > 0) {
@@ -595,7 +536,7 @@ export async function getPopularComparisonsData(): Promise<typeof popularCompari
 }
 
 export async function filterProducts(options: FilterOptions): Promise<Product[]> {
-  let products = getStoredProducts();
+  let products = [...publicProducts()];
   const prices = getCatalogDisplayPrices(products);
 
   if (options.category) {
@@ -617,111 +558,21 @@ export async function filterProducts(options: FilterOptions): Promise<Product[]>
   return products;
 }
 
-function normalizeTurkish(text: string): string {
-  if (!text) return '';
-  return text
-    .replace(/İ/g, 'i')
-    .replace(/I/g, 'ı')
-    .toLocaleLowerCase('tr-TR')
-    .replace(/ı/g, 'i')
-    .replace(/ç/g, 'c')
-    .replace(/ğ/g, 'g')
-    .replace(/ö/g, 'o')
-    .replace(/ş/g, 's')
-    .replace(/ü/g, 'u')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .trim();
-}
-
-interface SearchIndexEntry {
-  product: Product;
-  nameNorm: string;
-  brandNorm: string;
-  catNorm: string;
-  slugNorm: string;
-  corpus: string;
-}
-
-let cachedSearchIndex: SearchIndexEntry[] | null = null;
-let lastProductsRef: Product[] | null = null;
-
-function getSearchIndex(): SearchIndexEntry[] {
-  const currentProducts = getStoredProducts().filter((p) => !isCanonicalExcluded(p.id) && !isCanonicalExcluded(p.slug));
-  if (cachedSearchIndex && lastProductsRef === currentProducts) {
-    return cachedSearchIndex;
-  }
-  
-  lastProductsRef = currentProducts;
-  cachedSearchIndex = currentProducts.map((p) => {
-    const nameNorm = normalizeTurkish(p.name || '');
-    const brandNorm = normalizeTurkish(p.brand || '');
-    const catNorm = normalizeTurkish(p.category || '');
-    const slugNorm = normalizeTurkish(p.slug || '');
-    const corpus = `${nameNorm} ${brandNorm} ${catNorm} ${slugNorm}`;
-
-    return {
-      product: p,
-      nameNorm,
-      brandNorm,
-      catNorm,
-      slugNorm,
-      corpus,
-    };
-  });
-
-  return cachedSearchIndex;
-}
+let cachedSearchIndex: SearchEntry<Product>[] = [];
+let lastProductsRef: Product[] | undefined;
 
 export async function searchProducts(query: string, limit?: number): Promise<Product[]> {
-  const q = normalizeTurkish(query);
-  if (!q) return [];
-
-  const tokens = q.split(/\s+/).filter(Boolean);
-  if (tokens.length === 0) return [];
-
-  const index = getSearchIndex();
-  const scoredResults: { product: Product; score: number }[] = [];
-
-  for (let i = 0; i < index.length; i++) {
-    const entry = index[i];
-    
-    // Quick token match against corpus
-    let matchesAll = true;
-    for (let t = 0; t < tokens.length; t++) {
-      if (!entry.corpus.includes(tokens[t])) {
-        matchesAll = false;
-        break;
-      }
-    }
-    if (!matchesAll) continue;
-
-    let score = 0;
-    if (entry.nameNorm === q) score += 1000;
-    else if (entry.nameNorm.startsWith(q)) score += 500;
-    else if (entry.nameNorm.includes(q)) score += 300;
-
-    for (let t = 0; t < tokens.length; t++) {
-      const tok = tokens[t];
-      if (entry.nameNorm.includes(tok)) score += 50;
-      if (entry.brandNorm.includes(tok)) score += 30;
-      if (entry.catNorm.includes(tok)) score += 15;
-    }
-
-    if (entry.product.releaseYear && entry.product.releaseYear >= 2025) score += 25;
-    if (entry.product.isPopular) score += 10;
-    if (entry.product.rating) score += entry.product.rating;
-
-    scoredResults.push({ product: entry.product, score });
+  if (!query.trim()) return [];
+  const products = publicProducts();
+  if (products !== lastProductsRef) {
+    cachedSearchIndex = products.map(indexProduct);
+    lastProductsRef = products;
   }
-
-  scoredResults.sort((a, b) => b.score - a.score);
-  const results = scoredResults.map((r) => r.product);
-  return limit ? results.slice(0, limit) : results;
+  return rankProducts(cachedSearchIndex, query, limit);
 }
 
 export async function getAllTablets(): Promise<Product[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all
     .filter((p) => p.category === 'tablets')
     .sort((a, b) => {
@@ -734,22 +585,22 @@ export async function getAllTablets(): Promise<Product[]> {
 }
 
 export async function getAllSmartwatches(): Promise<Product[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all.filter((p) => p.category === 'smartwatches');
 }
 
 export async function getAllHeadphones(): Promise<Product[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all.filter((p) => p.category === 'headphones');
 }
 
 export async function getAllConsoles(): Promise<Product[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all.filter((p) => p.category === 'consoles');
 }
 
 export async function getAllMonitors(): Promise<Product[]> {
-  const all = deduplicateProducts(getStoredProducts());
+  const all = deduplicateProducts(publicProducts());
   return all.filter((p) => p.category === 'monitors');
 }
 
@@ -760,7 +611,7 @@ export interface DynamicCategoryDistribution {
 }
 
 export async function getDynamicCategoryDistributionProducts(total: number = 20): Promise<DynamicCategoryDistribution> {
-  const all = getStoredProducts();
+  const all = publicProducts();
   const phones = await getAllSmartphones();
   const tvs = await getAllTVs();
   const appliances = await getAllAppliances();

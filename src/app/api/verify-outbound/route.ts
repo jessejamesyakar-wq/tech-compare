@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { PriceVerificationEngine } from '@/lib/security/priceVerification';
-import { getProductById } from '@/lib/data';
+import { getPublicProductById } from '@/lib/data';
 import { readLimitedJson } from '@/lib/security/requestBody';
 
 export async function POST(req: NextRequest) {
@@ -14,7 +14,7 @@ export async function POST(req: NextRequest) {
   } catch {
     return NextResponse.json({ success: false, error: 'Geçerli ürün ve mağaza bilgisi gerekli.' }, { status: 400 });
   }
-  const product = getProductById(body.productId);
+  const product = getPublicProductById(body.productId);
   if (!product) return NextResponse.json({ success: false, error: 'Ürün bulunamadı.' }, { status: 404 });
   const matching = (product.storeOffers || []).filter((offer) =>
     offer.storeName.trim().toLocaleLowerCase('tr-TR') === body.storeName.trim().toLocaleLowerCase('tr-TR')

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getProductById } from '@/lib/data';
+import { getPublicProductById } from '@/lib/data';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,7 +13,7 @@ export async function GET(
       return NextResponse.json({ error: 'Product ID required' }, { status: 400 });
     }
 
-    const product = await getProductById(id);
+    const product = await getPublicProductById(id);
     if (!product) {
       return NextResponse.json({ error: 'Product not found' }, { status: 404 });
     }

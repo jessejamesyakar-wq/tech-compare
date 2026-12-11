@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { PriceRepository } from '@/lib/db/priceRepository';
-import { getProductById } from '@/lib/data';
+import { getPublicProductById } from '@/lib/data';
 
 export async function GET(
   request: NextRequest,
@@ -8,7 +8,7 @@ export async function GET(
 ) {
   try {
     const { id } = await params;
-    const product = getProductById(id);
+    const product = getPublicProductById(id);
     if (!product) return NextResponse.json({ error: 'Ürün bulunamadı' }, { status: 404 });
     const history = await PriceRepository.getPriceHistory(product.id);
 

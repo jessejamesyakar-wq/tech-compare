@@ -3,7 +3,7 @@ import { getPriceFreshness } from './priceFreshness';
 
 export type SearchProduct = Product & {
   currentPrice?: number | null; lastSeenPrice?: number | null; displayPrice?: number | null;
-  priceStatus?: string; statusLabel?: string; lastCheckedAt?: string; activeStoreCount?: number;
+  priceStatus?: string; displayMode?: string; statusLabel?: string; lastCheckedAt?: string; activeStoreCount?: number;
 };
 const categoryPaths: Record<string, string> = { smartphones: 'phones', phones: 'phones', laptops: 'laptops',
   tvs: 'tvs', appliances: 'appliances', tablets: 'tablets', smartwatches: 'smartwatches',
@@ -28,7 +28,11 @@ export function getSearchPrice(p: SearchProduct, nowMs = Date.now()) {
   if ((p.priceStatus === 'stale' || p.priceStatus === 'fresh') && date.status === 'stale' && (previous ?? current) !== null) {
     return { value: previous ?? current, status: 'stale', label: date.label, heading: 'Son Görülen Fiyat' };
   }
-  return { value: positive(p.basePrice), status: 'unverified', label: 'Fiyat doğrulanmadı', heading: 'Katalog Referans Fiyatı' };
+  // Current API responses always carry a pricing decision. Older responses
+  // could include the raw base price even when the decision was no_offer.
+  const reference = p.priceStatus === undefined ? positive(p.basePrice)
+    : p.priceStatus === 'unverified' && p.displayMode === 'catalog_reference' ? positive(p.displayPrice) : null;
+  return { value: reference, status: 'unverified', label: 'Fiyat doğrulanmadı', heading: 'Katalog Referans Fiyatı' };
 }
 export function compareSearchPrices(a: SearchProduct, b: SearchProduct, direction: 'asc' | 'desc', nowMs = Date.now()) {
   const p1 = getSearchPrice(a, nowMs).value, p2 = getSearchPrice(b, nowMs).value;

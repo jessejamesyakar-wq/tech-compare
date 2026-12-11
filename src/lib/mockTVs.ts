@@ -157,19 +157,19 @@ export const mockTVs: Product[] = [
     "reviewCount": 180,
     "basePrice": 71249,
     "currency": "TL",
-    "releaseYear": 2024,
+    "releaseYear": 2025,
     "highlights": [
-      "75 inç QNED Panel",
-      "webOS 24",
-      "4K Ultra HD",
-      "20W Ses"
+      "75 inç 4K QNED ekran",
+      "60 Hz doğal yenileme hızı",
+      "α7 AI Processor 4K Gen8 ve webOS 25",
+      "3 HDMI ve 2 USB girişi"
     ],
     "specs": {
       "screenSizeInches": 75,
-      "displayTech": "QLED",
+      "displayTech": "QNED",
       "resolution": "4K Ultra HD",
       "refreshRateHz": 60,
-      "smartOs": "webOS",
+      "smartOs": "webOS 25",
       "audioPowerWatts": 20,
       "hdrSupport": [
         "HDR10",
@@ -177,8 +177,8 @@ export const mockTVs: Product[] = [
       ],
       "hdmiPorts": 3,
       "usbPorts": 2,
-      "energyClass": "F",
-      "processorEngine": "α5 AI Processor 4K Gen7"
+      "energyClass": "D",
+      "processorEngine": "α7 AI Processor 4K Gen8"
     },
     "storeOffers": [
       {
@@ -262,7 +262,32 @@ export const mockTVs: Product[] = [
         "price": 71610
       }
     ],
-    "epeyScore": 66
+    "epeyScore": 66,
+    "fieldSources": [
+      {
+        "fields": [
+          "releaseYear",
+          "specs.refreshRateHz",
+          "specs.smartOs",
+          "specs.displayTech",
+          "specs.processorEngine",
+          "specs.hdrSupport"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned/75qned80a6a/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 75QNED80A6A modelinin teknik özellikleri."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts",
+          "specs.energyClass",
+          "specs.usbPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/75qned80a6a/qned+ai-tvs-75qned80a6a-150238312.html",
+        "checkedAt": "2026-12-11T23:18:56.438Z",
+        "scopeNote": "Icecat 75QNED80A6A. Bağlantı sayıları ve SDR enerji sınıfı."
+      }
+    ]
   },
   {
     "id": "lg-75qned82a6b",
@@ -281,28 +306,28 @@ export const mockTVs: Product[] = [
     "reviewCount": 210,
     "basePrice": 59199,
     "currency": "TL",
-    "releaseYear": 2024,
+    "releaseYear": 2025,
     "highlights": [
-      "75 inç QNED Ekran",
-      "webOS 24",
-      "4K Ultra HD",
-      "20W Ses"
+      "75 inç 4K QNED ekran",
+      "60 Hz doğal yenileme hızı",
+      "α7 AI Processor 4K Gen8 ve webOS 25",
+      "3 HDMI ve 1 USB girişi"
     ],
     "specs": {
       "screenSizeInches": 75,
-      "displayTech": "QLED",
+      "displayTech": "QNED",
       "resolution": "4K Ultra HD",
       "refreshRateHz": 60,
-      "smartOs": "webOS",
+      "smartOs": "webOS 25",
       "audioPowerWatts": 20,
       "hdrSupport": [
         "HDR10",
         "HLG"
       ],
       "hdmiPorts": 3,
-      "usbPorts": 2,
-      "energyClass": "F",
-      "processorEngine": "α5 AI Processor 4K Gen7"
+      "usbPorts": 1,
+      "energyClass": "D",
+      "processorEngine": "α7 AI Processor 4K Gen8"
     },
     "storeOffers": [
       {
@@ -386,7 +411,32 @@ export const mockTVs: Product[] = [
         "price": 59500
       }
     ],
-    "epeyScore": 66
+    "epeyScore": 66,
+    "fieldSources": [
+      {
+        "fields": [
+          "releaseYear",
+          "specs.refreshRateHz",
+          "specs.smartOs",
+          "specs.displayTech",
+          "specs.processorEngine",
+          "specs.hdrSupport"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned/75qned82a6b/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 75QNED82A6B modelinin teknik özellikleri."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts",
+          "specs.energyClass",
+          "specs.usbPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/75qned82a6b/qned+ai-tvs-75qned82a6b-131351259.html",
+        "checkedAt": "2026-12-11T23:18:57.165Z",
+        "scopeNote": "Icecat 75QNED82A6B. Bağlantı sayıları ve SDR enerji sınıfı."
+      }
+    ]
   },
   {
     "id": "lg-86ut81006la",
@@ -515,7 +565,7 @@ export const mockTVs: Product[] = [
   {
     "id": "lg-75qned80t6a",
     "slug": "lg-75qned80t6a",
-    "name": "LG 75QNED80T6A 75\" 189 Ekran 4K QNED 120Hz webOS Smart TV",
+    "name": "LG 75QNED80T6A 75\" 189 Ekran 4K QNED 60Hz webOS Smart TV",
     "brand": "LG",
     "category": "tvs",
     "isPopular": true,
@@ -531,26 +581,26 @@ export const mockTVs: Product[] = [
     "currency": "TL",
     "releaseYear": 2024,
     "highlights": [
-      "75 inç QNED Ekran",
-      "120Hz Yenileme Hızı",
-      "webOS 24",
-      "20W Ses"
+      "75 inç 4K QNED ekran",
+      "60 Hz doğal yenileme hızı",
+      "α5 AI Processor 4K Gen7 ve webOS 24",
+      "3 HDMI ve 2 USB girişi"
     ],
     "specs": {
       "screenSizeInches": 75,
       "displayTech": "QNED",
       "resolution": "4K Ultra HD",
-      "refreshRateHz": 120,
-      "smartOs": "webOS",
+      "refreshRateHz": 60,
+      "smartOs": "webOS 24",
       "audioPowerWatts": 20,
       "hdrSupport": [
         "HDR10",
         "HLG"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E",
-      "processorEngine": "α8 AI Processor 4K"
+      "processorEngine": "α5 AI Processor 4K Gen7"
     },
     "storeOffers": [
       {
@@ -634,7 +684,32 @@ export const mockTVs: Product[] = [
         "price": 114600
       }
     ],
-    "epeyScore": 66
+    "epeyScore": 66,
+    "fieldSources": [
+      {
+        "fields": [
+          "releaseYear",
+          "specs.refreshRateHz",
+          "specs.smartOs",
+          "specs.displayTech",
+          "specs.processorEngine",
+          "specs.hdrSupport"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned/75qned80t6a/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 75QNED80T6A modelinin teknik özellikleri."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts",
+          "specs.energyClass",
+          "specs.usbPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/75qned80t6a/qned-tvs-8806091949974-75qned80t6a-120223478.html",
+        "checkedAt": "2026-12-11T23:18:58.620Z",
+        "scopeNote": "Icecat 75QNED80T6A. Bağlantı sayıları ve SDR enerji sınıfı."
+      }
+    ]
   },
   {
     "id": "lg-65qned816qa",
@@ -683,7 +758,7 @@ export const mockTVs: Product[] = [
         "Game Optimizer",
         "GeForce Now"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 2,
       "usbPorts": 2,
       "energyClass": "G",
       "processorEngine": "α7 Gen5 AI Processor 4K",
@@ -779,7 +854,17 @@ export const mockTVs: Product[] = [
         "price": 43930
       }
     ],
-    "epeyScore": 66
+    "epeyScore": 66,
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/65qned816qa/tvs-8806091621498-65qned816qa-99355102.html",
+        "checkedAt": "2026-12-11T23:18:59.341Z",
+        "scopeNote": "Icecat 65QNED816QA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
+    ]
   },
   {
     "id": "lg-75qned816re",
@@ -908,7 +993,7 @@ export const mockTVs: Product[] = [
   {
     "id": "lg-86qned80t6a",
     "slug": "lg-86qned80t6a",
-    "name": "LG 86QNED80T6A 86\" 218 Ekran 4K QNED 120Hz webOS Smart TV",
+    "name": "LG 86QNED80T6A 86\" 218 Ekran 4K QNED 60Hz webOS Smart TV",
     "brand": "LG",
     "category": "tvs",
     "isPopular": true,
@@ -924,26 +1009,26 @@ export const mockTVs: Product[] = [
     "currency": "TL",
     "releaseYear": 2024,
     "highlights": [
-      "86 inç QNED Dev Ekran",
-      "120Hz Yenileme Hızı",
-      "webOS 24",
-      "20W Ses"
+      "86 inç 4K QNED ekran",
+      "60 Hz doğal yenileme hızı",
+      "α5 AI Processor 4K Gen7 ve webOS 24",
+      "3 HDMI ve 2 USB girişi"
     ],
     "specs": {
       "screenSizeInches": 86,
       "displayTech": "QNED",
       "resolution": "4K Ultra HD",
-      "refreshRateHz": 120,
-      "smartOs": "webOS",
+      "refreshRateHz": 60,
+      "smartOs": "webOS 24",
       "audioPowerWatts": 20,
       "hdrSupport": [
         "HDR10",
         "HLG"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E",
-      "processorEngine": "α8 AI Processor 4K"
+      "processorEngine": "α5 AI Processor 4K Gen7"
     },
     "storeOffers": [
       {
@@ -1027,7 +1112,32 @@ export const mockTVs: Product[] = [
         "price": 75450
       }
     ],
-    "epeyScore": 69
+    "epeyScore": 69,
+    "fieldSources": [
+      {
+        "fields": [
+          "releaseYear",
+          "specs.refreshRateHz",
+          "specs.smartOs",
+          "specs.displayTech",
+          "specs.processorEngine",
+          "specs.hdrSupport"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned/86qned80t6a/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 86QNED80T6A modelinin teknik özellikleri."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts",
+          "specs.energyClass",
+          "specs.usbPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/86qned80t6a/qned-tvs-8806091960436-86qned80t6a-120220965.html",
+        "checkedAt": "2026-12-11T23:19:00.899Z",
+        "scopeNote": "Icecat 86QNED80T6A. Bağlantı sayıları ve SDR enerji sınıfı."
+      }
+    ]
   },
   {
     "id": "lg-oled48a16la",
@@ -6516,13 +6626,23 @@ export const mockTVs: Product[] = [
         "FreeSync",
         "G-Sync"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "F"
     },
     "epeyScore": 61,
     "images": [
       "/images/products/tvs/icecat-lg-75-75nu900b6la-75-inc.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/75nu900b6la/tvs-8806096762073-lg+nano+4k+uhd+ai+nu90+75-+2026+4k+smart+tv-145751363.html",
+        "checkedAt": "2026-12-11T23:19:05.342Z",
+        "scopeNote": "Icecat 75NU900B6LA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -6654,13 +6774,23 @@ export const mockTVs: Product[] = [
         "FreeSync",
         "G-Sync"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "F"
     },
     "epeyScore": 59,
     "images": [
       "/images/products/tvs/icecat-lg-65-65nu900b6la-65-inc.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/65nu900b6la/tvs-8806096753934-lg+nano+4k+uhd+ai+nu90+65-+2026+4k+smart+tv-145751353.html",
+        "checkedAt": "2026-12-11T23:19:06.048Z",
+        "scopeNote": "Icecat 65NU900B6LA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -6792,13 +6922,23 @@ export const mockTVs: Product[] = [
         "FreeSync",
         "G-Sync"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
     "epeyScore": 57,
     "images": [
       "/images/products/tvs/icecat-lg-55-55nu900b6la-55-inc.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/55nu900b6la/tvs-8806096772959-lg+nano+4k+uhd+ai+nu90+55-+2026+4k+smart+tv-145751477.html",
+        "checkedAt": "2026-12-11T23:19:06.781Z",
+        "scopeNote": "Icecat 55NU900B6LA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -6930,7 +7070,7 @@ export const mockTVs: Product[] = [
         "FreeSync",
         "G-Sync"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -6938,6 +7078,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-50-50nu900b6la-50-inc.jpg",
       "/images/products/tvs/lg-50-50nu900b6la.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/50nu900b6la/tvs-8806096762004-lg+nano+4k+uhd+ai+nu90+50-+2026+4k+smart+tv-145754331.html",
+        "checkedAt": "2026-12-11T23:19:07.504Z",
+        "scopeNote": "Icecat 50NU900B6LA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -7069,7 +7219,7 @@ export const mockTVs: Product[] = [
         "FreeSync",
         "G-Sync"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -7077,6 +7227,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-85-85qned70b6a-85-inc.jpg",
       "/images/products/tvs/lg-85-85qned70b6a.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/85qned70b6a/qned+ai+miniled-tvs-85qned70b6a-141978329.html",
+        "checkedAt": "2026-12-11T23:19:08.214Z",
+        "scopeNote": "Icecat 85QNED70B6A. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -7484,7 +7644,7 @@ export const mockTVs: Product[] = [
         "FreeSync",
         "G-Sync"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -7492,6 +7652,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-50-50qned70b6c-50-inc.jpg",
       "/images/products/tvs/lg-50-50qned70b6c.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/50qned70b6c/qned+ai+miniled-tvs-50qned70b6c-141978316.html",
+        "checkedAt": "2026-12-11T23:19:08.926Z",
+        "scopeNote": "Icecat 50QNED70B6C. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -13179,28 +13349,28 @@ export const mockTVs: Product[] = [
     "reviewCount": 170,
     "basePrice": 92629,
     "currency": "TL",
-    "releaseYear": 2024,
+    "releaseYear": 2025,
     "highlights": [
-      "86 inç Dev QNED Ekran",
-      "webOS 24",
-      "α8 AI Processor 4K",
-      "20W Ses"
+      "86 inç 4K QNED ekran",
+      "60 Hz doğal yenileme hızı",
+      "α7 AI Processor 4K Gen8 ve webOS 25",
+      "3 HDMI ve 1 USB girişi"
     ],
     "specs": {
       "screenSizeInches": 86,
-      "displayTech": "QLED",
+      "displayTech": "QNED",
       "resolution": "4K Ultra HD",
-      "refreshRateHz": 120,
-      "smartOs": "webOS",
+      "refreshRateHz": 60,
+      "smartOs": "webOS 25",
       "audioPowerWatts": 20,
       "hdrSupport": [
         "HDR10",
         "HLG"
       ],
-      "hdmiPorts": 4,
-      "usbPorts": 2,
+      "hdmiPorts": 3,
+      "usbPorts": 1,
       "energyClass": "E",
-      "processorEngine": "α8 AI Processor 4K"
+      "processorEngine": "α7 AI Processor 4K Gen8"
     },
     "storeOffers": [
       {
@@ -13284,7 +13454,32 @@ export const mockTVs: Product[] = [
         "price": 93100
       }
     ],
-    "epeyScore": 69
+    "epeyScore": 69,
+    "fieldSources": [
+      {
+        "fields": [
+          "releaseYear",
+          "specs.refreshRateHz",
+          "specs.smartOs",
+          "specs.displayTech",
+          "specs.processorEngine",
+          "specs.hdrSupport"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned/86qned82a6b/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 86QNED82A6B modelinin teknik özellikleri."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts",
+          "specs.energyClass",
+          "specs.usbPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/86qned82a6b/qned+ai-tvs-86qned82a6b-131351258.html",
+        "checkedAt": "2026-12-11T23:19:19.340Z",
+        "scopeNote": "Icecat 86QNED82A6B. Bağlantı sayıları ve SDR enerji sınıfı."
+      }
+    ]
   },
   {
     "id": "lg-65qned81b6a",
@@ -13687,9 +13882,10 @@ export const mockTVs: Product[] = [
     "reviewCount": 120,
     "currency": "TL",
     "highlights": [
-      "4K Ultra HD Canlı Ekran Teknolojisi",
-      "Akıllı webOS İşletim Sistemi",
-      "Yüksek Performanslı Oyun ve Sinema Modu"
+      "75 inç 4K QNED ekran",
+      "60 Hz doğal yenileme hızı",
+      "α7 AI Processor 4K Gen8 ve webOS 25",
+      "3 HDMI ve 1 USB girişi"
     ],
     "tags": [
       "LG",
@@ -13784,33 +13980,56 @@ export const mockTVs: Product[] = [
       "screenSizeInches": 75,
       "displayTech": "QNED",
       "resolution": "3840x2160 (4K)",
-      "refreshRateHz": 120,
+      "refreshRateHz": 60,
       "smartOs": "webOS 25",
       "audioPowerWatts": 20,
       "hdrSupport": [
-        "Dolby Vision",
         "HDR10",
         "HLG"
       ],
       "hdrFormats": [
-        "Dolby Vision",
         "HDR10",
         "HLG"
       ],
       "gamingFeatures": [
-        "VRR",
+        "VRR (60 Hz’e kadar)",
         "ALLM",
-        "Game Dashboard",
-        "FreeSync"
+        "Game Dashboard"
       ],
-      "hdmiPorts": 4,
-      "usbPorts": 2,
-      "energyClass": "E"
+      "hdmiPorts": 3,
+      "usbPorts": 1,
+      "energyClass": "D",
+      "processorEngine": "α7 AI Processor 4K Gen8"
     },
     "epeyScore": 81,
     "images": [
       "/images/products/tvs/icecat-lg-75-75qned82a6b-75-inc.jpg",
       "/images/products/tvs/lg-75-75qned82a6b.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "releaseYear",
+          "specs.refreshRateHz",
+          "specs.smartOs",
+          "specs.displayTech",
+          "specs.processorEngine",
+          "specs.hdrSupport"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned/75qned82a6b/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 75QNED82A6B modelinin teknik özellikleri."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts",
+          "specs.energyClass",
+          "specs.usbPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/75qned82a6b/qned+ai-tvs-75qned82a6b-131351259.html",
+        "checkedAt": "2026-12-11T23:19:21.448Z",
+        "scopeNote": "Icecat 75QNED82A6B. Bağlantı sayıları ve SDR enerji sınıfı."
+      }
     ]
   },
   {
@@ -13826,9 +14045,10 @@ export const mockTVs: Product[] = [
     "reviewCount": 120,
     "currency": "TL",
     "highlights": [
-      "4K Ultra HD Canlı Ekran Teknolojisi",
-      "Akıllı webOS İşletim Sistemi",
-      "Yüksek Performanslı Oyun ve Sinema Modu"
+      "75 inç 4K QNED ekran",
+      "60 Hz doğal yenileme hızı",
+      "α7 AI Processor 4K Gen8 ve webOS 25",
+      "3 HDMI ve 2 USB girişi"
     ],
     "tags": [
       "LG",
@@ -13923,32 +14143,55 @@ export const mockTVs: Product[] = [
       "screenSizeInches": 75,
       "displayTech": "QNED",
       "resolution": "3840x2160 (4K)",
-      "refreshRateHz": 120,
+      "refreshRateHz": 60,
       "smartOs": "webOS 25",
       "audioPowerWatts": 20,
       "hdrSupport": [
-        "Dolby Vision",
         "HDR10",
         "HLG"
       ],
       "hdrFormats": [
-        "Dolby Vision",
         "HDR10",
         "HLG"
       ],
       "gamingFeatures": [
-        "VRR",
+        "VRR (60 Hz’e kadar)",
         "ALLM",
-        "Game Dashboard",
-        "FreeSync"
+        "Game Dashboard"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
-      "energyClass": "E"
+      "energyClass": "D",
+      "processorEngine": "α7 AI Processor 4K Gen8"
     },
     "epeyScore": 81,
     "images": [
       "/images/products/tvs/lg-75-75qned80a6a.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "releaseYear",
+          "specs.refreshRateHz",
+          "specs.smartOs",
+          "specs.displayTech",
+          "specs.processorEngine",
+          "specs.hdrSupport"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned/75qned80a6a/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 75QNED80A6A modelinin teknik özellikleri."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts",
+          "specs.energyClass",
+          "specs.usbPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/75qned80a6a/qned+ai-tvs-75qned80a6a-150238312.html",
+        "checkedAt": "2026-12-11T23:19:22.159Z",
+        "scopeNote": "Icecat 75QNED80A6A. Bağlantı sayıları ve SDR enerji sınıfı."
+      }
     ]
   },
   {
@@ -14091,20 +14334,21 @@ export const mockTVs: Product[] = [
   },
   {
     "id": "lg-55-55qned70b6c",
-    "name": "LG 55\" 55QNED70B6C 4K Smart TV (2025)",
+    "name": "LG 55\" 55QNED70B6C 4K Smart TV (2026)",
     "slug": "lg-55-55qned70b6c-55-inc",
     "brand": "LG",
     "category": "tvs",
     "basePrice": 37569,
-    "releaseYear": 2025,
+    "releaseYear": 2026,
     "isPopular": true,
     "rating": 4.7,
     "reviewCount": 120,
     "currency": "TL",
     "highlights": [
-      "4K Ultra HD Canlı Ekran Teknolojisi",
-      "Akıllı webOS İşletim Sistemi",
-      "Yüksek Performanslı Oyun ve Sinema Modu"
+      "55 inç 4K QNED Mini LED ekran",
+      "60 Hz doğal yenileme hızı",
+      "α7 AI Processor 4K Gen9 ve webOS 26",
+      "3 HDMI ve 1 USB girişi"
     ],
     "tags": [
       "LG",
@@ -14197,35 +14441,66 @@ export const mockTVs: Product[] = [
     ],
     "specs": {
       "screenSizeInches": 55,
-      "displayTech": "QNED",
+      "displayTech": "QNED Mini LED",
       "resolution": "3840x2160 (4K)",
-      "refreshRateHz": 120,
-      "smartOs": "webOS 25",
+      "refreshRateHz": 60,
+      "smartOs": "webOS 26",
       "audioPowerWatts": 20,
       "hdrSupport": [
-        "Dolby Vision",
         "HDR10",
         "HLG"
       ],
       "hdrFormats": [
-        "Dolby Vision",
         "HDR10",
         "HLG"
       ],
       "gamingFeatures": [
-        "VRR",
+        "VRR (60 Hz’e kadar)",
         "ALLM",
-        "Game Dashboard",
-        "FreeSync"
+        "Game Dashboard"
       ],
-      "hdmiPorts": 4,
-      "usbPorts": 2,
-      "energyClass": "E"
+      "hdmiPorts": 3,
+      "usbPorts": 1,
+      "energyClass": "E",
+      "processorEngine": "α7 AI Processor 4K Gen9"
     },
     "epeyScore": 77,
     "images": [
       "/images/products/tvs/icecat-lg-55-55qned70b6c-55-inc.jpg",
       "/images/products/tvs/lg-55-55qned70b6c.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "releaseYear",
+          "specs.displayTech"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned/55qned70b6c/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 55QNED70B6C model yılı ve panel teknolojisi."
+      },
+      {
+        "fields": [
+          "specs.refreshRateHz",
+          "specs.smartOs",
+          "specs.displayTech",
+          "specs.processorEngine",
+          "specs.hdrSupport"
+        ],
+        "sourceUrl": "https://www.lg.com/uk/tvs-soundbars/qned/55qned70b6c/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG, 55QNED70B6C modeline ait ekran ve işlemci bilgileri."
+      },
+      {
+        "fields": [
+          "specs.hdmiPorts",
+          "specs.energyClass",
+          "specs.usbPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/55qned70b6c/qned+ai+miniled-tvs-55qned70b6c-141978347.html",
+        "checkedAt": "2026-12-11T23:19:23.559Z",
+        "scopeNote": "Icecat 55QNED70B6C. Bağlantı sayıları ve SDR enerji sınıfı."
+      }
     ]
   },
   {
@@ -14354,7 +14629,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -14362,6 +14637,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-75-75nu900b6la-75-inc-1.jpg",
       "/images/products/tvs/lg-75-75nu900b6la-1.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/75nu900b6la/tvs-8806096762073-lg+nano+4k+uhd+ai+nu90+75-+2026+4k+smart+tv-145751363.html",
+        "checkedAt": "2026-12-11T23:19:24.285Z",
+        "scopeNote": "Icecat 75NU900B6LA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -14490,7 +14775,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -14498,6 +14783,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-65-65qned82a6b-65-inc.jpg",
       "/images/products/tvs/lg-65-65qned82a6b.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/65qned82a6b/qned+ai-tvs-65qned82a6b-131351266.html",
+        "checkedAt": "2026-12-11T23:19:24.998Z",
+        "scopeNote": "Icecat 65QNED82A6B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -14761,7 +15056,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -14769,6 +15064,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-65-65qned70a6a-65-inc.jpg",
       "/images/products/tvs/lg-65-65qned70a6a.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/65qned70a6a/qned+ai-tvs-8806096456842-65qned70a6a-131351269.html",
+        "checkedAt": "2026-12-11T23:19:26.409Z",
+        "scopeNote": "Icecat 65QNED70A6A. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -15167,7 +15472,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -15175,6 +15480,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-65-65nu900b6la-65-inc-1.jpg",
       "/images/products/tvs/lg-65-65nu900b6la-1.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/65nu900b6la/tvs-8806096753934-lg+nano+4k+uhd+ai+nu90+65-+2026+4k+smart+tv-145751353.html",
+        "checkedAt": "2026-12-11T23:19:32.142Z",
+        "scopeNote": "Icecat 65NU900B6LA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -15439,7 +15754,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -15447,6 +15762,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-55-55qned82a6b-55-inc.jpg",
       "/images/products/tvs/lg-55-55qned82a6b.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/55qned82a6b/qned+ai-tvs-55qned82a6b-131351260.html",
+        "checkedAt": "2026-12-11T23:19:33.687Z",
+        "scopeNote": "Icecat 55QNED82A6B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -15575,7 +15900,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -15583,6 +15908,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-55-55qned70a6a-55-inc.jpg",
       "/images/products/tvs/lg-55-55qned70a6a.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/55qned70a6a/qned+ai-tvs-55+inch+lg+qned+ai+qned70+4k+smart+tv+2025-131351270.html",
+        "checkedAt": "2026-12-11T23:19:34.398Z",
+        "scopeNote": "Icecat 55QNED70A6A. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -15981,7 +16316,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -15989,6 +16324,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-65-65nano80a6b-65-inc.jpg",
       "/images/products/tvs/lg-65-65nano80a6b.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/65nano80a6b/nanocell+ai-tvs-8806096461938-65nano80a6b-131351280.html",
+        "checkedAt": "2026-12-11T23:19:36.476Z",
+        "scopeNote": "Icecat 65NANO80A6B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -16523,7 +16868,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -16531,6 +16876,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-55-55nu900b6la-55-inc-1.jpg",
       "/images/products/tvs/lg-55-55nu900b6la-1.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/55nu900b6la/tvs-8806096772959-lg+nano+4k+uhd+ai+nu90+55-+2026+4k+smart+tv-145751477.html",
+        "checkedAt": "2026-12-11T23:19:39.280Z",
+        "scopeNote": "Icecat 55NU900B6LA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -16659,7 +17014,7 @@ export const mockTVs: Product[] = [
       "gamingFeatures": [
         "ALLM"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
@@ -16667,6 +17022,16 @@ export const mockTVs: Product[] = [
     "images": [
       "/images/products/tvs/icecat-lg-55-55nano80a6b-55-inc.jpg",
       "/images/products/tvs/lg-55-55nano80a6b.jpg"
+    ],
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/55nano80a6b/nanocell+ai-tvs-8806096461884-50+inch+lg+nanocell+ai+nano80+4k+smart+tv+2025-131351281.html",
+        "checkedAt": "2026-12-11T23:19:39.996Z",
+        "scopeNote": "Icecat 55NANO80A6B. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
     ]
   },
   {
@@ -17243,12 +17608,11 @@ export const mockTVs: Product[] = [
     "reviewCount": 45,
     "image": "/images/products/tvs/icecat-lg-85qned93a6a.jpg",
     "highlights": [
-      "Dev 85\" (216 cm) 4K QNED Mini LED & Precision Dimming Pro",
-      "100/120/144 Hz Gerçek Panel Hızı (3840x2160p @ 144Hz Destekli)",
-      "α8 (Alpha8) Gen2 AI Processor 4K & Dynamic Tone Mapping Pro",
-      "Dolby Vision & Dolby Atmos 40W 2.2 Kanal Ses + 20W Dahili Subwoofer",
-      "webOS 25 Akıllı Sistem (5 Yıl Boyunca 4 Güncelleme Garantili)",
-      "4x HDMI 2.1 (4K @ 144Hz, eARC, QMS, ALLM), Wi-Fi 6, Bluetooth 5.3 & Zero Connect"
+      "85 inç 4K QNED Mini LED ekran",
+      "120 Hz doğal yenileme hızı, VRR ile 144 Hz’e kadar",
+      "α8 AI Processor 4K Gen2 ve webOS 25",
+      "40 W, 2.2 kanal ses",
+      "4 HDMI girişi, 4K 120 Hz ve eARC desteği"
     ],
     "tags": [
       "LG",
@@ -17343,7 +17707,7 @@ export const mockTVs: Product[] = [
       "screenSizeInches": 85,
       "displayTech": "QNED Mini LED",
       "resolution": "4K Ultra HD (3840x2160)",
-      "refreshRateHz": 144,
+      "refreshRateHz": 120,
       "smartOs": "webOS 25",
       "audioPowerWatts": 40,
       "hdrFormats": [
@@ -17352,10 +17716,10 @@ export const mockTVs: Product[] = [
         "HLG"
       ],
       "gamingFeatures": [
-        "4K @ 144Hz VRR",
+        "VRR (144 Hz’e kadar)",
         "ALLM",
-        "FreeSync Premium",
-        "HGIG Mode",
+        "FreeSync",
+        "HGiG",
         "Game Optimizer"
       ],
       "hdmiPorts": 4,
@@ -17377,7 +17741,21 @@ export const mockTVs: Product[] = [
       "/images/products/tvs/lg-55qned81b6a-1.jpg"
     ],
     "isFeatured": true,
-    "epeyScore": 84
+    "epeyScore": 84,
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.refreshRateHz",
+          "specs.hdmiPorts",
+          "specs.gamingFeatures",
+          "specs.audioPowerWatts",
+          "specs.smartOs"
+        ],
+        "sourceUrl": "https://www.lg.com/tr/tv-soundbar/qned-evo/85qned93a6a/",
+        "checkedAt": "2026-12-11T23:28:32.424Z",
+        "scopeNote": "LG Türkiye, 85QNED93A6A. Doğal panel hızı ve değişken yenileme üst sınırı ayrı değerlendirildi."
+      }
+    ]
   },
   {
     "id": "tv-lg-lg-48-oled48c64la-48-inc",
@@ -18236,11 +18614,21 @@ export const mockTVs: Product[] = [
         "Game Optimizer",
         "120Hz"
       ],
-      "hdmiPorts": 4,
+      "hdmiPorts": 3,
       "usbPorts": 2,
       "energyClass": "E"
     },
-    "epeyScore": 75
+    "epeyScore": 75,
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/65qned80a6a/qned+ai-tvs-65qned80a6a-151653166.html",
+        "checkedAt": "2026-12-11T23:19:44.231Z",
+        "scopeNote": "Icecat 65QNED80A6A. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
+    ]
   },
   {
     "id": "tv-lg-lg-55-55nano90a6b-55-inc",
@@ -25712,11 +26100,21 @@ export const mockTVs: Product[] = [
         "HDR10",
         "HLG"
       ],
-      "hdmiPorts": 3,
+      "hdmiPorts": 4,
       "usbPorts": 2,
       "energyClass": "G"
     },
-    "epeyScore": 61
+    "epeyScore": 61,
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/55sm8600pla/tvs-8806098383771-55sm8600pla-70416035.html",
+        "checkedAt": "2026-12-11T23:19:51.363Z",
+        "scopeNote": "Icecat 55SM8600PLA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
+    ]
   },
   {
     "id": "lg-55qned80t6a",
@@ -26720,11 +27118,21 @@ export const mockTVs: Product[] = [
         "HDR10",
         "HLG"
       ],
-      "hdmiPorts": 3,
+      "hdmiPorts": 4,
       "usbPorts": 2,
       "energyClass": "G"
     },
-    "epeyScore": 59
+    "epeyScore": 59,
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/65nano816na/nanocell-tvs-8806091000453-65nano816na-78656358.html",
+        "checkedAt": "2026-12-11T23:19:57.163Z",
+        "scopeNote": "Icecat 65NANO816NA. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
+    ]
   },
   {
     "id": "lg-65nano796ne",
@@ -27980,11 +28388,21 @@ export const mockTVs: Product[] = [
         "HDR10",
         "HLG"
       ],
-      "hdmiPorts": 3,
+      "hdmiPorts": 2,
       "usbPorts": 2,
       "energyClass": "G"
     },
-    "epeyScore": 57
+    "epeyScore": 57,
+    "fieldSources": [
+      {
+        "fields": [
+          "specs.hdmiPorts"
+        ],
+        "sourceUrl": "https://icecat.biz/en/p/lg/55up77006lb/tvs-8806091221728-55up77006lb-89969585.html",
+        "checkedAt": "2026-12-11T23:20:04.389Z",
+        "scopeNote": "Icecat 55UP77006LB. Yalnızca HDMI bağlantı noktası sayısı kontrol edildi."
+      }
+    ]
   },
   {
     "id": "tv-tcl-55c655-pro",
