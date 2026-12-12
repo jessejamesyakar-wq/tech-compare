@@ -300,8 +300,118 @@ export function cleanAlphanumeric(text: string): string {
   return normalizeTr(text).replace(/[^a-z0-9]/g, "");
 }
 
-export function findProductByNameOrId(products: any[], nameOrId: string) {
-  if (!nameOrId || typeof nameOrId !== "string") return null;
+// ---- Kimlik koruması -------------------------------------------------------
+// Sorulan modelin numarası veya türü (Pro, Ultra, Slim...) kayıtta yoksa komşu
+// model sessizce onun yerine konmaz; "bulunamadı" denir ve yakın kayıtlar önerilir.
+const VARIANT_WORDS = ["pro", "max", "ultra", "plus", "mini", "air", "fe", "lite", "slim", "classic", "se", "digital", "seriesx", "seriess"];
+
+const SPOKEN_ALIASES: [RegExp, string][] = [
+  [/\bayfon\b/gi, "iphone"],
+  [/\bmaks\b/gi, "max"],
+  [/\bsamsun\b/gi, "samsung"],
+  [/\bgalaksi\b/gi, "galaxy"],
+];
+
+function applySpokenAliases(normalized: string): string {
+  return SPOKEN_ALIASES.reduce((text, [pattern, value]) => text.replace(pattern, value), normalized);
+}
+
+function identityText(text: string): string {
+  return applySpokenAliases(normalizeTr(text))
+    .replace(/\+/g, " plus ")
+    .replace(/\bseries\s+([xs])\b/g, "series$1")
+    // Kapasite, ekran boyutu, kasa boyutu ve bağlantı birimleri model numarası değildir.
+    .replace(/\b\d{1,4}(?:[.,]\d+)?\s*(?:gb|tb|mah|hz|w|mp|mm|cm|inc|inch|nit|nits)\b/g, " ")
+    .replace(/\b\d{1,3}(?:[.,]\d+)?\s*(?:''|"|”)/g, " ")
+    .replace(/\b(?:4k|8k|2k|5g|4g|3g|2g)\b/g, " ")
+    .replace(/([a-z])(\d)/g, "$1 $2")
+    .replace(/(\d)([a-z])/g, "$1 $2")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function identityTokens(text: string): { numbers: string[]; words: string[] } {
+  const tokens = identityText(text).split(" ").filter(Boolean);
+  return {
+    // 2019-2039 arası dört haneli sayı model yılıdır; kimlik numarası sayılmaz.
+    numbers: tokens.filter((token) => /^\d+$/.test(token) && !/^20[1-3]\d$/.test(token)),
+    words: tokens.filter((token) => /^[a-z]+$/.test(token)),
+  };
+}
+
+const countOf = (list: string[], value: string) => list.filter((item) => item === value).length;
+
+/** True when the product cannot be the model the question names. */
+export function conflictsWithNamedIdentity(query: string, product: { name?: string }): boolean {
+  const asked = identityTokens(query);
+  const recorded = identityTokens(product?.name || "");
+  if (asked.numbers.some((number) => !recorded.numbers.includes(number))) return true;
+  return VARIANT_WORDS.some((word) => countOf(asked.words, word) > countOf(recorded.words, word));
+}
+
+/** How many variant words the record carries that the question did not ask for. */
+function unrequestedVariantCount(query: string, product: { name?: string }): number {
+  const asked = identityTokens(query);
+  const recorded = identityTokens(product?.name || "");
+  return VARIANT_WORDS.reduce(
+    (total, word) => total + Math.max(0, countOf(recorded.words, word) - countOf(asked.words, word)),
+    0
+  );
+}
+
+/** How many words of the question the record's name lacks ("macbook" is not an iPad). */
+function missingNameWordCount(query: string, product: { name?: string; brand?: string }): number {
+  const recorded = new Set(identityTokens(`${product?.brand || ""} ${product?.name || ""}`).words);
+  return identityTokens(query).words.filter(
+    (word) => word.length >= 3 && !SEARCH_STOP_WORDS.has(word) && !recorded.has(word)
+  ).length;
+}
+
+/** Catalogue names that resemble an unresolved request; offered, never substituted. */
+export function nearestCatalogNames(query: string, products: any[], limit: number = 3, category?: string): string[] {
+  const raw = applySpokenAliases(normalizeTr(query)).replace(/[^a-z0-9]+/g, " ").split(" ")
+    .filter((token) => token.length >= 2 && !SEARCH_STOP_WORDS.has(token));
+  if (raw.length === 0) return [];
+  const scored: { family: string; score: number }[] = [];
+  for (const product of products) {
+    if (category && product.category !== category) continue;
+    const tokens = normalizeTr(`${product.brand || ""} ${product.name || ""}`).replace(/[^a-z0-9]+/g, " ").split(" ").filter(Boolean);
+    let score = 0;
+    let hits = 0;
+    let wordHit = false;
+    for (const token of raw) {
+      const numeric = /^\d+$/.test(token);
+      if (tokens.includes(token)) {
+        score += numeric ? 1 : 2;
+        hits++;
+        if (!numeric) wordHit = true;
+      } else if (token.length >= 4 && /\d/.test(token) && /[a-z]/.test(token) && tokens.some((t) => t.includes(token))) {
+        // "s95h" sorusu "65s95h" kaydını önerir.
+        score += 3;
+        hits++;
+        wordHit = true;
+      }
+    }
+    if (!wordHit || hits / raw.length < 0.66) continue;
+    const family = String(product.name || "").replace(/\s*\([^)]*\)/g, "").replace(/\s+/g, " ").trim();
+    if (family) scored.push({ family, score });
+  }
+  scored.sort((a, b) => b.score - a.score);
+  const names: string[] = [];
+  for (const entry of scored) {
+    if (!names.includes(entry.family)) names.push(entry.family);
+    if (names.length >= limit) break;
+  }
+  return names;
+}
+
+export function findProductByNameOrId(products: any[], requested: string) {
+  if (!requested || typeof requested !== "string") return null;
+  const directRecord = products.find((p) => p.id === requested || p.slug === requested);
+  if (directRecord) return directRecord;
+  // "ayfon 18 pro maks" gibi söylendiği gibi yazılan adlar gerçek ada çevrilir.
+  // Ek soyma burada yapılmaz: "17e", "5i" gibi harfle biten modeller ayrı ürünlerdir.
+  const nameOrId = applySpokenAliases(requested);
   const normalized = normalizeTr(nameOrId);
   if (normalized.length < 2 || SEARCH_STOP_WORDS.has(normalized)) return null;
 
@@ -330,7 +440,7 @@ export function findProductByNameOrId(products: any[], nameOrId: string) {
     dreame: "dreame-bot-l20-ultra",
     roborock: "roborock-saros-20-sonic",
     playstation: "console-960253", // PS5 Pro
-    ps5: "console-960253",
+    ps5: "console-430620", // PS5 (standart); Pro yalnız "ps5 pro" denince
     xbox: "console-447547", // Xbox Series X
     dyson: "dyson-v15-detect",
   };
@@ -361,6 +471,7 @@ export function findProductByNameOrId(products: any[], nameOrId: string) {
   }
 
   const candidateFilter = (p: any) => {
+    if (conflictsWithNamedIdentity(nameOrId, p)) return false;
     if (qModelCodes.length > 0) {
       const pClean = cleanAlphanumeric(p.name || "");
       const pId = (p.id || "").toLowerCase();
@@ -421,6 +532,16 @@ export function findProductByNameOrId(products: any[], nameOrId: string) {
         if (aMatches && !bMatches) return -1;
         if (bMatches && !aMatches) return 1;
       }
+
+      // Soruda geçen kelimeleri taşıyan kayıt önce gelir: "MacBook Air M4" bir iPad Air değildir.
+      const missingA = missingNameWordCount(nameOrId, a);
+      const missingB = missingNameWordCount(nameOrId, b);
+      if (missingA !== missingB) return missingA - missingB;
+
+      // "PlayStation 5" sorusu Slim, Digital veya Pro kaydına kaymaz.
+      const extraA = unrequestedVariantCount(nameOrId, a);
+      const extraB = unrequestedVariantCount(nameOrId, b);
+      if (extraA !== extraB) return extraA - extraB;
 
       const scoreA = a.aceleEtmeScore ?? a.epeyScore ?? 80;
       const scoreB = b.aceleEtmeScore ?? b.epeyScore ?? 80;
@@ -483,7 +604,7 @@ export function findProductByNameOrId(products: any[], nameOrId: string) {
 
   // Only fall back to catalog search if query is not purely common words and has at least 3 chars
   if (cleanQ.length >= 3) {
-    const searched = searchProductsInCatalog(nameOrId, 5);
+    const searched = searchProductsInCatalog(nameOrId, 40);
     const validSearched = searched.filter(candidateFilter);
     if (validSearched.length > 0) {
       const best = rankCandidates(validSearched);
@@ -565,6 +686,14 @@ export function resolveCompareProducts(
         .filter(Boolean);
 
       let message = `Üzgünüm, belirttiğin ürünlerden '${unresolved.join("', '")}' modelini kataloğumuzda bulamadım. Tam model adını veya doğruluğunu kontrol edip tekrar yazar mısın? 🐧`;
+      const nearby = unresolved
+        .map((u) => ({ asked: u, names: nearestCatalogNames(u, catalog, 3, matched[0]?.category) }))
+        .filter((entry) => entry.names.length > 0);
+      if (nearby.length > 0) {
+        message = `'${unresolved.join("', '")}' adıyla eşleşen bir katalog kaydı bulamadım; başka bir modeli onun yerine koymuyorum.\n\n${nearby
+          .map((entry) => `'${entry.asked}' için katalogdaki en yakın kayıtlar: ${entry.names.join(", ")}.`)
+          .join("\n")}\n\nBunlardan biriyle kıyaslamamı ister misin? 🐧`;
+      }
       if (capacityClarifications.length > 0) {
         message = `${capacityClarifications.join(" ")} Lütfen geçerli bir kapasite seçerek tekrar deneyin. 🐧`;
       }
@@ -969,11 +1098,12 @@ export function tryExtractComparisonFromMessage(message: string): string[] | nul
   // "iphone 17 vs samsung s26 kıyasla" into only "17" and "samsung".
   const comparisonText = normalizeTr(message)
     .replace(/\b(?:lutfen|dostum|bana|kiyasla|karsilastir|karsilastirmasi|kiyaslamasi)\b/g, ' ')
-    .replace(/[?!,]+/g, ' ').trim();
+    .replace(/,/g, ' , ').replace(/[?!]+/g, ' ').trim();
   if (/\s+(?:vs\.?|versus|karsi)\s+/i.test(comparisonText)
       || /kiyas|karsilastir/.test(normalizeTr(message))) {
-    const parts = comparisonText.split(/\s+(?:vs\.?|versus|karsi|ile|ve)\s+/i).map(part => part.trim()).filter(Boolean);
-    if (parts.length === 2 && parts.every(part => /[a-z]/i.test(part) && /\d/.test(part))) return parts;
+    const parts = comparisonText.split(/\s+(?:vs\.?|versus|karsi|ile|ve|,)\s+/i).map(part => part.trim()).filter(Boolean);
+    // Üç ve daha fazla ürün de döner; hangi ikisinin açılacağını soran taraf çağırandır.
+    if (parts.length >= 2 && parts.every(part => /[a-z]/i.test(part) && /\d/.test(part))) return parts;
   }
 
   // 1. Bilinen amiral gemisi veya popüler model adları
@@ -1022,10 +1152,10 @@ export function tryExtractComparisonFromMessage(message: string): string[] | nul
     { key: "dyson", label: "Dyson V15 Detect" },
     { key: "playstation 5 pro", label: "PlayStation 5 Pro" },
     { key: "playstation 5 slim", label: "PlayStation 5 Slim" },
-    { key: "playstation 5", label: "PlayStation 5 Pro" },
+    { key: "playstation 5", label: "PlayStation 5" },
     { key: "ps5 pro", label: "PlayStation 5 Pro" },
     { key: "ps5 slim", label: "PlayStation 5 Slim" },
-    { key: "ps5", label: "PlayStation 5 Pro" },
+    { key: "ps5", label: "PlayStation 5" },
     { key: "xbox series x", label: "Xbox Series X" },
     { key: "xbox series s", label: "Xbox Series S" },
   ];
@@ -1073,7 +1203,7 @@ export function tryExtractComparisonFromMessage(message: string): string[] | nul
   matchedSpans.sort((a, b) => a.start - b.start);
   const foundFromKeywords = Array.from(new Set(matchedSpans.map((s) => s.label)));
   if (foundFromKeywords.length >= 2) {
-    return [foundFromKeywords[0], foundFromKeywords[1]];
+    return foundFromKeywords;
   }
 
   // 2. Doğrudan "A mu/mı/mi/mü B (mi/mu)?" veya "A'mı B'mi" kalıbı
@@ -1136,7 +1266,9 @@ export function tryExtractComparisonFromMessage(message: string): string[] | nul
           /(?:iphone|apple|samsung|galaxy|xiaomi|redmi|poco|huawei|sony|lg|philips|tcl|dyson|roborock|dreame|ps5|playstation|xbox|asus|lenovo|dell|hp|acer|macbook|ipad|watch|\d{2,})/i.test(
             norm
           );
-        return hasBrandOrModel;
+        if (hasBrandOrModel) return true;
+        const brands = new Set(getStoredProducts().map((item) => normalizeTr(item.brand || "")).filter(Boolean));
+        return tokens.some((token) => brands.has(token));
       };
 
       if (isValidCandidate(parts[0]) && isValidCandidate(parts[1])) {

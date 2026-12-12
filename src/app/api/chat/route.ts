@@ -163,6 +163,11 @@ export async function POST(req: Request) {
         sidePanel = setupPanel;
       } else {
         const compParts = tryExtractComparisonFromMessage(trimmedPrompt);
+        if (compParts && compParts.length > 2) {
+          // Yan panel iki ürün gösterir; üçüncüyü sessizce atmak yerine sorulur.
+          return createFallbackStreamResponse(null, [], trimmedPrompt,
+            `Şu an iki ürünü yan yana kıyaslayabiliyorum. ${compParts.length} ürün yazdın: ${compParts.join(', ')}. Hangi ikisini açayım? 🐧`);
+        }
         if (compParts && compParts.length >= 2) {
           const compResult = resolveCompareProducts(compParts);
           if (compResult.ok && compResult.data) {
