@@ -18,14 +18,27 @@ function parseFrame(frame: string): ChatStreamEvent | null {
 export async function* readChatEvents(body: ReadableStream<Uint8Array>, options: {
   signal: AbortSignal; idleMs?: number; totalMs?: number; onChunk?: () => void;
 }): AsyncGenerator<ChatStreamEvent> {
+  const checkAborted = () => { if (options.signal.aborted) throw new DOMException('Durduruldu', 'AbortError'); };
+  const isDone = (frame: ChatStreamEvent) => {
+    if (frame.event === 'done' && frame.data !== '[DONE]') throw new Error('Yanıt tamamlanma işareti doğrulanamadı.');
+    return frame.event === 'done' || frame.data === '[DONE]';
+  };
   const reader = body.getReader();
   const decoder = new TextDecoder();
   const deadline = Date.now() + (options.totalMs ?? 90000);
   let buffer = '';
   let bytes = 0;
+  let deliveredText = false;
+  const checkFrame = (frame: ChatStreamEvent) => {
+    if (frame.event === 'text' && frame.data !== '[DONE]') deliveredText = true;
+    if (frame.event !== 'status' || !deliveredText) return;
+    let status: { reason?: string };
+    try { status = JSON.parse(frame.data); } catch { return; }
+    if (status?.reason === 'stream_interrupted') throw new Error('Model yanıtı tamamlanmadan bağlantı kesildi. Lütfen yeniden dene.');
+  };
   try {
     while (true) {
-      if (options.signal.aborted) throw new DOMException('Durduruldu', 'AbortError');
+      checkAborted();
       const remaining = deadline - Date.now();
       if (remaining <= 0) throw new Error('Yanıt süresi doldu. Lütfen tekrar dene.');
       let timer: ReturnType<typeof setTimeout> | undefined;
@@ -39,24 +52,42 @@ export async function* readChatEvents(body: ReadableStream<Uint8Array>, options:
         clearTimeout(timer);
         options.signal.removeEventListener('abort', onAbort);
       });
+      checkAborted();
       if (chunk.done) { buffer += decoder.decode(); break; }
       options.onChunk?.();
+      checkAborted();
       bytes += chunk.value.byteLength;
       if (bytes > 2_000_000) throw new Error('Yanıt boyut sınırını aştı.');
       buffer += decoder.decode(chunk.value, { stream: true });
       let separator: RegExpExecArray | null;
       while ((separator = /\r\n\r\n|\n\n|\r\r/.exec(buffer))) {
+        checkAborted();
         const frame = parseFrame(buffer.slice(0, separator.index));
         buffer = buffer.slice(separator.index + separator[0].length);
         if (!frame) continue;
-        if (frame.event === 'done' || frame.data === '[DONE]') return;
+        if (isDone(frame)) return;
+        checkFrame(frame);
         yield frame;
       }
     }
+    checkAborted();
     const tail = parseFrame(buffer);
-    if (tail && tail.event !== 'done' && tail.data !== '[DONE]') yield tail;
+    if (tail) {
+      if (isDone(tail)) return;
+      checkFrame(tail);
+      yield tail;
+    }
+    checkAborted();
+    throw new Error('Yanıt tamamlanmadan bağlantı kesildi. Lütfen yeniden dene.');
   } finally {
     await reader.cancel().catch(() => {});
     reader.releaseLock();
   }
+}
+
+/** Keep delivered text visible, but mark the turn as failed (not chat history). */
+export function formatChatStreamFailure(partial: string, detail: string): string {
+  const warning = '⚠️ RoboPengu Bağlantı Hatası: ' + detail;
+  const visible = partial.replace(/\[\/?(?:VOICE_SUMMARY|SUMMARY_CHAT|DEEP_ANALYSIS)\]/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  return visible ? warning + '\n\n' + visible : warning;
 }
