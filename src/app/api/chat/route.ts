@@ -398,6 +398,7 @@ export async function POST(req: Request) {
           // C. Gemini metin akışını SSE olarak gönder
           let hasEnqueuedText = false;
           let fallbackSent = false;
+          let streamInterrupted = false;
           let isTruncated = false;
           let lastFinishReason: string | null = null;
           let capturedUsageMetadata: any = null;
@@ -424,7 +425,8 @@ export async function POST(req: Request) {
               }
             }
           } catch (streamErr: any) {
-            controller.enqueue(encoder.encode('event: status\ndata: {"mode":"unavailable","reason":"stream_interrupted"}\n\n'));
+            streamInterrupted = true;
+            controller.enqueue(encoder.encode('event: status\ndata: {"mode":"unavailable","completed":false,"reason":"stream_interrupted"}\n\n'));
             console.warn("[RoboPengu][STREAM] Akış ortasında hata:", streamErr?.message);
             if (!hasEnqueuedText) {
               const fallbackText = customFallbackReply || buildCatalogChatReply(sidePanel, matchedProducts);
@@ -444,7 +446,7 @@ export async function POST(req: Request) {
               usage: capturedUsageMetadata,
               model: capturedModelVersion || geminiStreamResult.modelUsed,
             })}\n\n`));
-          } else if (hasEnqueuedText) {
+          } else if (hasEnqueuedText && !streamInterrupted) {
             controller.enqueue(encoder.encode(`event: status\ndata: ${JSON.stringify({
               mode: 'ai',
               completed: true,

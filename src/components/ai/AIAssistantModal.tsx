@@ -1,6 +1,6 @@
 'use client';
 
-import { readChatEvents } from '@/lib/ai/chatStream';
+import { readChatEvents, formatChatStreamFailure } from '@/lib/ai/chatStream';
 import { CHAT_HISTORY_KEY, decodeChatHistory, encodeChatHistory } from '@/lib/ai/chatHistory';
 import { INSUFFICIENT_COMPARISON } from '@/lib/ai/chatEvidence';
 import React, { useState, useEffect, useRef } from 'react';
@@ -1224,13 +1224,14 @@ export function AIAssistantModal({
       }
       console.error('[RoboPengu][ERROR] Chat request failed:', err);
       const detailedError = err?.message || 'Bilinmeyen hata';
+      isTruncated = true; // Do not speak an incomplete answer or its transport warning.
       if (activeRequestIdRef.current === currentRequestId) {
         setMessages((prev) =>
           prev.map((m) =>
             m.id === botMsgId
               ? {
                   ...m,
-                  content: `⚠️ RoboPengu Bağlantı Hatası: ${detailedError}`,
+                  content: formatChatStreamFailure(m.content, detailedError),
                   isStreaming: false,
                 }
               : m
@@ -1654,7 +1655,9 @@ export function AIAssistantModal({
                         m.content.includes('[SUMMARY_CHAT]') ||
                         m.content.includes('[DEEP_ANALYSIS]') ||
                         /(?:^|\n)(?:###?\s*(?:1[\.\)]\s*)?Ekran|###?\s*1[\.\)]|##\s*1[\.\)])/i.test(m.content));
-                    const displayContent = isAssistant
+                    const displayContent = isAssistant && m.content.startsWith('⚠️')
+                      ? m.content
+                      : isAssistant
                       ? (isComparisonMsg && chatSummary ? chatSummary : cleanDisplay)
                       : m.content;
 
