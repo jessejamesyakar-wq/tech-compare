@@ -1,6 +1,7 @@
 'use client';
 
 import { readChatEvents, formatChatStreamFailure } from '@/lib/ai/chatStream';
+import { createFeedbackSubmitter, type FeedbackState } from '@/lib/ai/feedbackSubmission';
 import { CHAT_HISTORY_KEY, decodeChatHistory, encodeChatHistory } from '@/lib/ai/chatHistory';
 import { INSUFFICIENT_COMPARISON } from '@/lib/ai/chatEvidence';
 import React, { useState, useEffect, useRef } from 'react';
@@ -565,7 +566,21 @@ export function AIAssistantModal({
   const recognitionRef = useRef<any>(null);
   const activeUtteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
   const toastTimeoutRef = useRef<NodeJS.Timeout | null>(null);
-  const [feedbackMap, setFeedbackMap] = useState<Record<string, 'positive' | 'negative'>>({});
+  const [feedbackMap, setFeedbackMap] = useState<Record<string, FeedbackState>>({});
+  const feedbackSubmitterRef = useRef(createFeedbackSubmitter());
+
+  const sendFeedback = (message: ChatMessage, index: number, rating: 'positive' | 'negative', report = false) => {
+    const previous = messages.slice(0, index).reverse().find(turn => turn.role === 'user');
+    const key = message.id + (report ? ':report' : ':vote');
+    void feedbackSubmitterRef.current(key, {
+      messageId: message.id,
+      userPrompt: previous?.content || '',
+      assistantResponse: message.content,
+      rating,
+      ...(report ? { reasonCategory: 'other' as const, userComment: 'Kullanıcı uygunsuz yanıt bildirdi.' }
+        : rating === 'negative' ? { reasonCategory: 'misunderstood' as const, userComment: 'Kullanıcı yanıtı yetersiz veya hatalı buldu.' } : {}),
+    }, state => setFeedbackMap(prev => ({ ...prev, [key]: state })));
+  };
 
   const showSpeechToast = (msg: string) => {
     setSpeechToast(msg);
@@ -1713,66 +1728,44 @@ export function AIAssistantModal({
                                   )}
                                 </button>
 
-                                {/* RoboPengu Öğrenme & Geri Bildirim Butonları (Thumbs Up / Down) */}
-                                <div className="flex items-center gap-1">
-                                  {feedbackMap[m.id] ? (
-                                    <span className="text-[10px] font-medium text-slate-400 flex items-center gap-1 animate-in fade-in">
-                                      {feedbackMap[m.id] === 'positive' ? '👍 Katkın için teşekkürler' : '🛡️ İncelenmek üzere kaydedildi'}
+                                {/* A successful server acknowledgement, not an optimistic durable save. */}
+                                {m.id !== 'welcome' && messages.slice(0, idx).some(turn => turn.role === 'user') && (
+                                  <div className="flex flex-wrap items-center justify-end gap-1">
+                                    {(!feedbackMap[m.id + ':vote'] || feedbackMap[m.id + ':vote'].status === 'failed') && (
+                                      <>
+                                        <span className="text-[10px] text-slate-500 hidden sm:inline">Yararlı mıydı?</span>
+                                        <button type="button" onClick={() => sendFeedback(m, idx, 'positive')}
+                                          className="min-h-11 min-w-11 inline-flex items-center justify-center rounded-md text-slate-500 hover:text-emerald-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+                                          title="Yararlı buldum" aria-label="Yanıtı yararlı buldum">
+                                          <ThumbsUp className="w-4 h-4" />
+                                        </button>
+                                        <button type="button" onClick={() => sendFeedback(m, idx, 'negative')}
+                                          className="min-h-11 min-w-11 inline-flex items-center justify-center rounded-md text-slate-500 hover:text-rose-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+                                          title="Hatalı veya yetersiz buldum" aria-label="Yanıtı hatalı veya yetersiz buldum">
+                                          <ThumbsDown className="w-4 h-4" />
+                                        </button>
+                                      </>
+                                    )}
+                                    <span role="status" className="text-xs text-slate-500 dark:text-slate-400">
+                                      {feedbackMap[m.id + ':vote']?.message}
                                     </span>
-                                  ) : (
-                                    <>
-                                      <span className="text-[10px] text-slate-400 mr-1 hidden sm:inline">Yararlı mıydı?</span>
-                                      <button
-                                        type="button"
-                                        onClick={async () => {
-                                          const prevUser = [...messages].slice(0, idx).reverse().find((x) => x.role === 'user');
-                                          setFeedbackMap((prev) => ({ ...prev, [m.id]: 'positive' }));
-                                          try {
-                                            await fetch('/api/ai/feedback', {
-                                              method: 'POST',
-                                              headers: { 'Content-Type': 'application/json' },
-                                              body: JSON.stringify({
-                                                messageId: m.id,
-                                                userPrompt: prevUser?.content || '',
-                                                assistantResponse: m.content,
-                                                rating: 'positive',
-                                              }),
-                                            });
-                                          } catch {}
-                                        }}
-                                        className="p-1 rounded-md text-slate-400 hover:text-emerald-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
-                                        title="Yararlı buldum"
-                                      >
-                                        <ThumbsUp className="w-3.5 h-3.5" />
-                                      </button>
-                                      <button
-                                        type="button"
-                                        onClick={async () => {
-                                          const prevUser = [...messages].slice(0, idx).reverse().find((x) => x.role === 'user');
-                                          setFeedbackMap((prev) => ({ ...prev, [m.id]: 'negative' }));
-                                          try {
-                                            await fetch('/api/ai/feedback', {
-                                              method: 'POST',
-                                              headers: { 'Content-Type': 'application/json' },
-                                              body: JSON.stringify({
-                                                messageId: m.id,
-                                                userPrompt: prevUser?.content || '',
-                                                assistantResponse: m.content,
-                                                rating: 'negative',
-                                                reasonCategory: 'misunderstood',
-                                                userComment: 'Kullanıcı yanıtı yetersiz veya hatalı buldu.',
-                                              }),
-                                            });
-                                          } catch {}
-                                        }}
-                                        className="p-1 rounded-md text-slate-400 hover:text-rose-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
-                                        title="Hatalı veya yetersiz buldum"
-                                      >
-                                        <ThumbsDown className="w-3.5 h-3.5" />
-                                      </button>
-                                    </>
-                                  )}
-                                </div>
+                                  </div>
+                                )}
+                              </div>
+                            )}
+
+                            {/* Independent reporting remains available even after a vote or a partial response. */}
+                            {!m.isStreaming && m.id !== 'welcome' && m.content.trim() && messages.slice(0, idx).some(turn => turn.role === 'user') && (
+                              <div className="flex flex-col items-start gap-0.5">
+                                <button type="button"
+                                  disabled={feedbackMap[m.id + ':report']?.status === 'pending' || feedbackMap[m.id + ':report']?.status === 'accepted'}
+                                  onClick={() => sendFeedback(m, idx, 'negative', true)}
+                                  className="min-h-11 px-2 text-xs font-medium text-slate-600 dark:text-slate-300 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-60"
+                                  aria-label="Uygunsuz yanıtı bildir">
+                                  Uygunsuz yanıtı bildir
+                                </button>
+                                <span className="text-xs text-slate-500 dark:text-slate-400">Bildirim için soru ve yanıt sunucuya gönderilir.</span>
+                                <span role="status" className="text-xs text-slate-600 dark:text-slate-300">{feedbackMap[m.id + ':report']?.message}</span>
                               </div>
                             )}
 
